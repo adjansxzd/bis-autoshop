@@ -1,0 +1,71 @@
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 8 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: analytics, corsheaders, django_filters, drf_spectacular, humanize, messages, rest_framework, staticfiles
+[REDACTED: sensitive information]
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying catalog.0001_initial... OK
+  Applying catalog.0002_product_product_active_created_idx... OK
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying accounts.0001_initial... OK
+  Applying accounts.0002_alter_user_managers... OK
+  Applying accounts.0003_user_address_garagecar... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying catalog.0003_product_image_product_oem_numbers_product_specs_and_more... OK
+  Applying catalog.0004_product_model_3d... OK
+  Applying orders.0001_initial... OK
+  Applying inventory.0001_initial... OK
+  Applying orders.0002_orderitem_warehouse... OK
+  Applying orders.0003_order_order_user_created_idx_and_more... OK
+  Applying inventory.0002_seed_default_warehouse_stock... OK
+  Applying inventory.0003_stockreceipt_posted_at... OK
+  Applying inventory.0004_stockreceipt_number_and_more... OK
+  Applying inventory.0005_supplier... OK
+  Applying orders.0004_order_comment_order_delivery_cost_and_more... OK
+  Applying orders.0005_kaspi_payment... OK
+  Applying sessions.0001_initial... OK
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+[REDACTED: sensitive information]
+test_02_reject_quantity_above_stock (orders.test_last_item.LastItemTests.test_02_reject_quantity_above_stock) ... ok
+test_03_purchase_reduces_stock_to_zero (orders.test_last_item.LastItemTests.test_03_purchase_reduces_stock_to_zero) ... ok
+test_04_cannot_add_after_sellout (orders.test_last_item.LastItemTests.test_04_cannot_add_after_sellout) ... ok
+test_05_two_customers_one_item (orders.test_last_item.LastItemTests.test_05_two_customers_one_item) ... ok
+test_06_failed_checkout_preserves_cart (orders.test_last_item.LastItemTests.test_06_failed_checkout_preserves_cart) ... ok
+test_07_cancellation_restores_last_item (orders.test_last_item.LastItemTests.test_07_cancellation_restores_last_item) ... ok
+test_08_repeated_cancel_does_not_duplicate_stock (orders.test_last_item.LastItemTests.test_08_repeated_cancel_does_not_duplicate_stock) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.069s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).

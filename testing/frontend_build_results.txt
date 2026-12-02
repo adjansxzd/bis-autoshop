@@ -1,0 +1,21 @@
+
+> frontend@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-IQ6HEIH4.js      | main          | 533.48 kB |               128.19 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+styles-LGQV3RTS.css   | styles        |  17.87 kB |                 2.42 kB
+chunk-X7LCJJBL.js     | -             |   1.19 kB |               537 bytes
+
+                      | Initial total | 587.13 kB |               142.48 kB
+
+Lazy chunk files      | Names         |  Raw size | Estimated transfer size
+chunk-FX2JXT2O.js     | model-viewer  |   1.04 MB |               243.12 kB
+
+Application bundle generation complete. [5.894 seconds] - 2026-12-02T17:57:20.282Z
+
+Output location: /Users/aidon/Desktop/bis-autoshop-main/frontend/dist/frontend
+
