@@ -76,8 +76,14 @@
           <h3>{{ (delivery() === 'courier' ? 'co.where' : 'co.contact') | t }}</h3>
           <div class="fields">
             <label>{{ 'cart.phone' | t }}<input type="tel" name="phone" [(ngModel)]="phone" placeholder="+7 701 234 56 78" /></label>
+            @if (phone.trim() && !isPhoneValid()) {
+              <p class="small">Enter a valid Kazakhstan phone number.</p>
+            }
             @if (delivery() === 'courier') {
               <label class="wide">{{ 'cart.address' | t }}<input type="text" name="address" [(ngModel)]="address" placeholder="Almaty, Abay avenue 128, apt 24" /></label>
+              @if (address.trim() && !isAddressValid()) {
+                <p class="small">Please enter a more complete delivery address (at least 10 characters).</p>
+              }
             }
           </div>
           <p class="note">{{ 'co.call_note' | t }}</p>
