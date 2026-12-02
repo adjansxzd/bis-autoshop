@@ -11,13 +11,18 @@ from .models import GarageCar
 
 User = get_user_model()
 
-PHONE_RE = re.compile(r"^\+?[0-9\s\-()]{10,20}$")
-
-
 def clean_phone(value):
-    if value and not PHONE_RE.match(value):
-        raise serializers.ValidationError(_("Enter a valid phone number, e.g. +7 700 123 45 67."))
-    return value
+    if not value:
+        return ""
+
+    phone = re.sub(r"[\s()-]", "", value)
+
+    if not re.fullmatch(r"(?:\+7|7|8)[0-9]{10}", phone):
+        raise serializers.ValidationError(
+            _("Enter a valid phone number.")
+        )
+
+    return "+7" + phone[-10:]
 
 
 class UserSerializer(serializers.ModelSerializer):

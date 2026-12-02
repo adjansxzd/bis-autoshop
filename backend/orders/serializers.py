@@ -1,3 +1,4 @@
+from accounts.serializers import clean_phone
 from django.utils.translation import gettext as _
 from drf_spectacular.utils import extend_schema_field
 from rest_framework import serializers
@@ -104,9 +105,22 @@ class CheckoutSerializer(serializers.Serializer):
     phone = serializers.CharField(max_length=20)
     comment = serializers.CharField(max_length=500, required=False, allow_blank=True)
 
+    def validate_phone(self, value):
+        if not value.strip():
+            raise serializers.ValidationError(
+                _("Enter the phone number.")
+            )
+        return clean_phone(value)
+
     def validate(self, attrs):
-        if attrs["delivery_method"] == Order.Delivery.COURIER and not attrs.get("shipping_address", "").strip():
-            raise serializers.ValidationError({"shipping_address": _("Enter the delivery address.")})
+        address = attrs.get("shipping_address", "").strip()
+
+        if attrs["delivery_method"] == Order.Delivery.COURIER:
+            if not address:
+                raise serializers.ValidationError({
+                    "shipping_address": _("Enter the delivery address.")
+                })
+        attrs["shipping_address"] = address
         return attrs
 
 

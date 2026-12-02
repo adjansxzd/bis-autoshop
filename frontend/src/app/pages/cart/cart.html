@@ -75,12 +75,41 @@
         <div class="card details">
           <h3>{{ (delivery() === 'courier' ? 'co.where' : 'co.contact') | t }}</h3>
           <div class="fields">
-            <label>{{ 'cart.phone' | t }}<input type="tel" name="phone" [(ngModel)]="phone" placeholder="+7 701 234 56 78" /></label>
+            <label>
+              {{ 'cart.phone' | t }}
+              <input type="tel" name="phone"
+                maxlength="20"
+                [(ngModel)]="phone"
+                [class.invalid]="phone.length > 0 && !isPhoneValid()"
+                [attr.aria-invalid]="phone.length > 0 && !isPhoneValid()"
+                placeholder="+7 701 234 56 78" />
+              @if (phone.length > 0 && !isPhoneValid()) {
+                <span class="field-error">
+                  Enter a valid phone number, e.g. +7 701 234 56 78.
+                </span>
+              }
+            </label>
+
             @if (delivery() === 'courier') {
-              <label class="wide">{{ 'cart.address' | t }}<input type="text" name="address" [(ngModel)]="address" placeholder="Almaty, Abay avenue 128, apt 24" /></label>
+              <label class="wide">
+                {{ 'cart.address' | t }}
+                <input type="text" name="address"
+                  maxlength="255"
+                  [(ngModel)]="address"
+                  [class.invalid]="address.length > 0 && !isAddressValid()"
+                  [attr.aria-invalid]="address.length > 0 && !isAddressValid()"
+                  placeholder="Almaty, Abay avenue 128, apt 24" />
+                @if (address.length > 0 && !isAddressValid()) {
+                  <span class="field-error">
+                    Enter a valid delivery address.
+                  </span>
+                }
+              </label>
             }
           </div>
-          <p class="note">{{ 'co.call_note' | t }}</p>
+          @if (delivery() === 'courier') {
+            <p class="note">{{ 'co.call_note' | t }}</p>
+          }
         </div>
 
         <!-- 2. payment -->

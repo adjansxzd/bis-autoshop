@@ -58,3 +58,35 @@
   .side { grid-column: 1 / -1; flex-direction: row; align-items: center; }
   .opts, .opts.three, .fields { grid-template-columns: 1fr; gap: 12px; }
 }
+
+/* Checkout validation feedback */
+.fields {
+  align-items: start;
+}
+
+.fields label {
+  min-width: 0;
+}
+
+.fields input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.fields .field-error {
+  color: var(--danger);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.fields input.invalid {
+  border-color: var(--danger);
+}
+
+.fields input.invalid:focus {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 3px color-mix(
+    in srgb, var(--danger) 15%, transparent
+  );
+}

@@ -1,3 +1,4 @@
+import { isValidPhone, isValidDeliveryAddress } from '../../core/validation';
 import { Component, OnInit, computed, effect, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
@@ -97,8 +98,18 @@ export class CartPage implements OnInit {
     return free ? '0 ₸' : Math.round(Number(o.courier_price)).toLocaleString('ru-RU') + ' ₸';
   }
 
+  isPhoneValid(): boolean {
+    return isValidPhone(this.phone);
+  }
+
+  isAddressValid(): boolean {
+    return this.delivery() === 'pickup'
+      ? this.address.trim().length <= 255
+      : isValidDeliveryAddress(this.address);
+  }
+
   canPlace() {
-    return !!this.phone.trim() && (this.delivery() === 'pickup' || !!this.address.trim());
+    return this.isPhoneValid() && this.isAddressValid();
   }
 
   checkout() {
