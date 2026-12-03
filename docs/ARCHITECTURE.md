@@ -61,14 +61,17 @@ StockMovement (journal: receipt / sale / return) → Warehouse, Product, Order?,
 
 **Status change:** `change_order_status()` allows only forward moves; cancel only from New/Paid and returns stock with a "return" journal entry; every change writes an `OrderEvent`.
 
-## 6. Deployment view (planned)
+## 6. Deployment view
 
-| Part | Option |
+One web app on **PythonAnywhere** (step by step: [DEPLOYMENT.md](DEPLOYMENT.md)):
+
+| Part | How |
 |---|---|
-| Backend | Render / PythonAnywhere, `gunicorn`, `DJANGO_DEBUG=0`, `HTTPS=1`, PostgreSQL |
-| Frontend | `ng build` → Netlify / Vercel (static files) |
-| Media | server disk or S3-compatible storage |
-| Secrets | environment variables (`DJANGO_SECRET_KEY`, `GOOGLE_CLIENT_ID`), never in git |
+| Frontend | `npm run build` (production environment: API at `/api`) → files served by Django + WhiteNoise at `/` |
+| Backend | Django WSGI app, `DJANGO_DEBUG=0`, settings in `.env` (secret key, host, `HTTPS=1`) |
+| Database | SQLite file on the server disk (PostgreSQL / MySQL possible with one setting) |
+| Static / media | `/static/` (admin, Swagger) and `/media/` (uploaded photos, 3D models) — static-file mappings |
+| Secrets | `.env` on the server only, never in git |
 
 ## 7. Technology choices
 

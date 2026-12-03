@@ -1,0 +1,2590 @@
+{
+  "_about": "Demo data for `python manage.py seed` (BIS AutoShop course project). Prices in tenge (KZT). OEM numbers, specs, suppliers and reviewers are DEMO / fictional data.",
+  "categories": [
+    {
+      "slug": "brakes",
+      "name_en": "Brakes",
+      "name_ru": "Тормозная система",
+      "icon": "disc"
+    },
+    {
+      "slug": "engine-oil",
+      "name_en": "Engine oil & fluids",
+      "name_ru": "Масла и жидкости",
+      "icon": "droplet"
+    },
+    {
+      "slug": "filters",
+      "name_en": "Filters",
+      "name_ru": "Фильтры",
+      "icon": "filter"
+    },
+    {
+      "slug": "lighting",
+      "name_en": "Lighting",
+      "name_ru": "Освещение",
+      "icon": "bulb"
+    },
+    {
+      "slug": "suspension",
+      "name_en": "Suspension",
+      "name_ru": "Подвеска",
+      "icon": "spring"
+    },
+    {
+      "slug": "ignition",
+      "name_en": "Ignition",
+      "name_ru": "Зажигание",
+      "icon": "spark"
+    },
+    {
+      "slug": "electrics",
+      "name_en": "Batteries & electrics",
+      "name_ru": "Аккумуляторы и электрика",
+      "icon": "battery"
+    },
+    {
+      "slug": "cooling",
+      "name_en": "Cooling system",
+      "name_ru": "Система охлаждения",
+      "icon": "thermo"
+    },
+    {
+      "slug": "tires",
+      "name_en": "Tires & wheels",
+      "name_ru": "Шины и диски",
+      "icon": "wheel"
+    },
+    {
+      "slug": "body",
+      "name_en": "Body & mirrors",
+      "name_ru": "Кузов и зеркала",
+      "icon": "car"
+    },
+    {
+      "slug": "care",
+      "name_en": "Car care",
+      "name_ru": "Автохимия и уход",
+      "icon": "spray"
+    },
+    {
+      "slug": "accessories",
+      "name_en": "Accessories",
+      "name_ru": "Аксессуары",
+      "icon": "star"
+    }
+  ],
+  "brands": [
+    {
+      "name": "Bosch",
+      "country": "Germany"
+    },
+    {
+      "name": "Brembo",
+      "country": "Italy"
+    },
+    {
+      "name": "Castrol",
+      "country": "United Kingdom"
+    },
+    {
+      "name": "Mann-Filter",
+      "country": "Germany"
+    },
+    {
+      "name": "Philips",
+      "country": "Netherlands"
+    },
+    {
+      "name": "KYB",
+      "country": "Japan"
+    },
+    {
+      "name": "Michelin",
+      "country": "France"
+    },
+    {
+      "name": "Toyota Genuine",
+      "country": "Japan"
+    },
+    {
+      "name": "NGK",
+      "country": "Japan"
+    },
+    {
+      "name": "Denso",
+      "country": "Japan"
+    },
+    {
+      "name": "Varta",
+      "country": "Germany"
+    },
+    {
+      "name": "Liqui Moly",
+      "country": "Germany"
+    },
+    {
+      "name": "Motul",
+      "country": "France"
+    },
+    {
+      "name": "Valeo",
+      "country": "France"
+    },
+    {
+      "name": "Sachs",
+      "country": "Germany"
+    },
+    {
+      "name": "Gates",
+      "country": "USA"
+    },
+    {
+      "name": "Osram",
+      "country": "Germany"
+    },
+    {
+      "name": "Hella",
+      "country": "Germany"
+    },
+    {
+      "name": "Continental",
+      "country": "Germany"
+    },
+    {
+      "name": "Nokian",
+      "country": "Finland"
+    },
+    {
+      "name": "Hyundai/Kia Genuine",
+      "country": "South Korea"
+    },
+    {
+      "name": "TRW",
+      "country": "Germany"
+    },
+    {
+      "name": "AIRLINE",
+      "country": "Russia"
+    },
+    {
+      "name": "Baseus",
+      "country": "China"
+    }
+  ],
+  "cars": {
+    "camry": {
+      "make": "Toyota",
+      "model": "Camry",
+      "year_from": 2018,
+      "year_to": 2024
+    },
+    "prado": {
+      "make": "Toyota",
+      "model": "Land Cruiser Prado",
+      "year_from": 2010,
+      "year_to": 2023
+    },
+    "elantra": {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "year_from": 2016,
+      "year_to": 2023
+    },
+    "tucson": {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "year_from": 2015,
+      "year_to": 2024
+    },
+    "rio": {
+      "make": "Kia",
+      "model": "Rio",
+      "year_from": 2017,
+      "year_to": 2023
+    },
+    "cobalt": {
+      "make": "Chevrolet",
+      "model": "Cobalt",
+      "year_from": 2013,
+      "year_to": 2023
+    },
+    "granta": {
+      "make": "Lada",
+      "model": "Granta",
+      "year_from": 2011,
+      "year_to": 2024
+    },
+    "polo": {
+      "make": "Volkswagen",
+      "model": "Polo",
+      "year_from": 2015,
+      "year_to": 2022
+    },
+    "corolla": {
+      "make": "Toyota",
+      "model": "Corolla",
+      "year_from": 2013,
+      "year_to": 2024
+    },
+    "rav4": {
+      "make": "Toyota",
+      "model": "RAV4",
+      "year_from": 2013,
+      "year_to": 2024
+    },
+    "lc200": {
+      "make": "Toyota",
+      "model": "Land Cruiser 200",
+      "year_from": 2008,
+      "year_to": 2021
+    },
+    "accent": {
+      "make": "Hyundai",
+      "model": "Accent",
+      "year_from": 2011,
+      "year_to": 2020
+    },
+    "sonata": {
+      "make": "Hyundai",
+      "model": "Sonata",
+      "year_from": 2015,
+      "year_to": 2023
+    },
+    "creta": {
+      "make": "Hyundai",
+      "model": "Creta",
+      "year_from": 2016,
+      "year_to": 2024
+    },
+    "sportage": {
+      "make": "Kia",
+      "model": "Sportage",
+      "year_from": 2016,
+      "year_to": 2024
+    },
+    "k5": {
+      "make": "Kia",
+      "model": "K5",
+      "year_from": 2020,
+      "year_to": 2024
+    },
+    "cerato": {
+      "make": "Kia",
+      "model": "Cerato",
+      "year_from": 2013,
+      "year_to": 2024
+    },
+    "nexia": {
+      "make": "Chevrolet",
+      "model": "Nexia",
+      "year_from": 2016,
+      "year_to": 2023
+    },
+    "vesta": {
+      "make": "Lada",
+      "model": "Vesta",
+      "year_from": 2015,
+      "year_to": 2024
+    },
+    "niva": {
+      "make": "Lada",
+      "model": "Niva Legend",
+      "year_from": 2010,
+      "year_to": 2024
+    },
+    "octavia": {
+      "make": "Skoda",
+      "model": "Octavia",
+      "year_from": 2013,
+      "year_to": 2024
+    },
+    "qashqai": {
+      "make": "Nissan",
+      "model": "Qashqai",
+      "year_from": 2014,
+      "year_to": 2022
+    }
+  },
+  "descriptions": {
+    "brakes": {
+      "en": "{name} by {brand}. Strong, stable braking with low dust and quiet operation. Replace in pairs on the same axle.",
+      "ru": "{name} от {brand}. Уверенное торможение, мало пыли и без скрипа. Меняйте парой на одной оси."
+    },
+    "engine-oil": {
+      "en": "{name} by {brand}. Protects the engine from wear and deposits; check your owner's manual for the right spec.",
+      "ru": "{name} от {brand}. Защищает двигатель от износа и отложений; допуск смотрите в руководстве к авто."
+    },
+    "filters": {
+      "en": "{name} by {brand}. High filtration efficiency for clean air and oil. Recommended at every service.",
+      "ru": "{name} от {brand}. Высокая степень фильтрации. Рекомендуется менять при каждом ТО."
+    },
+    "lighting": {
+      "en": "{name} by {brand}. Brighter, whiter light for safer night driving.",
+      "ru": "{name} от {brand}. Более яркий и белый свет для безопасной езды ночью."
+    },
+    "suspension": {
+      "en": "{name} by {brand}. Restores handling and comfort on Kazakhstan roads.",
+      "ru": "{name} от {brand}. Возвращает управляемость и комфорт на наших дорогах."
+    },
+    "ignition": {
+      "en": "{name} by {brand}. Reliable cold starts and smooth engine running.",
+      "ru": "{name} от {brand}. Надёжный холодный пуск и ровная работа двигателя."
+    },
+    "electrics": {
+      "en": "{name} by {brand}. Dependable power even at −30 °C.",
+      "ru": "{name} от {brand}. Надёжная работа даже при −30 °C."
+    },
+    "cooling": {
+      "en": "{name} by {brand}. Keeps the engine at the right temperature in summer and winter.",
+      "ru": "{name} от {brand}. Поддерживает нужную температуру двигателя летом и зимой."
+    },
+    "tires": {
+      "en": "{name} by {brand}. Grip, comfort and long tread life.",
+      "ru": "{name} от {brand}. Сцепление, комфорт и долгий срок службы протектора."
+    },
+    "body": {
+      "en": "{name} by {brand}. Exact fit, ready to install.",
+      "ru": "{name} от {brand}. Точная посадка, готово к установке."
+    },
+    "care": {
+      "en": "{name} by {brand}. Keeps your car clean and protected.",
+      "ru": "{name} от {brand}. Чистота и защита вашего автомобиля."
+    },
+    "accessories": {
+      "en": "{name} by {brand}. Practical addition for everyday driving.",
+      "ru": "{name} от {brand}. Полезное дополнение для каждой поездки."
+    }
+  },
+  "suppliers": [
+    {
+      "key": "dala",
+      "name": "ТОО «Дала Авто Трейд»",
+      "contact_person": "Ерлан Сапаров",
+      "email": "sales@dala-autotrade.kz",
+      "receipt_prefix": "DAT"
+    },
+    {
+      "key": "volt",
+      "name": "ТОО «ВольтЛайн Казахстан»",
+      "contact_person": "Айгерим Нурланова",
+      "email": "orders@voltline.kz",
+      "receipt_prefix": "VL"
+    },
+    {
+      "key": "style",
+      "name": "ТОО «АвтоСтиль Центр»",
+      "contact_person": "Дмитрий Ким",
+      "email": "info@autostyle-center.kz",
+      "receipt_prefix": "ASC"
+    }
+  ],
+  "category_supplier": {
+    "brakes": "dala",
+    "engine-oil": "dala",
+    "filters": "dala",
+    "cooling": "dala",
+    "suspension": "dala",
+    "electrics": "volt",
+    "lighting": "volt",
+    "ignition": "volt",
+    "accessories": "style",
+    "care": "style",
+    "body": "style",
+    "tires": "style"
+  },
+  "products": [
+    {
+      "sku": "BR-001",
+      "name_en": "Front brake pads",
+      "name_ru": "Передние тормозные колодки",
+      "category": "brakes",
+      "brand": "Brembo",
+      "price": 24900,
+      "opening_stock": 15,
+      "fits": [
+        "camry",
+        "elantra",
+        "tucson"
+      ],
+      "oem_numbers": "04465-33471, 58101-2SA70",
+      "specs": [
+        {
+          "en": "Axle",
+          "ru": "Ось",
+          "value": "Front / Передняя"
+        },
+        {
+          "en": "Width",
+          "ru": "Ширина",
+          "value": "137 mm"
+        },
+        {
+          "en": "Wear indicator",
+          "ru": "Датчик износа",
+          "value": "Yes / Да"
+        }
+      ]
+    },
+    {
+      "sku": "BR-002",
+      "name_en": "Ventilated brake disc",
+      "name_ru": "Вентилируемый тормозной диск",
+      "category": "brakes",
+      "brand": "Brembo",
+      "price": 38500,
+      "opening_stock": 8,
+      "fits": [
+        "camry",
+        "prado"
+      ],
+      "oem_numbers": "43512-33150",
+      "specs": [
+        {
+          "en": "Diameter",
+          "ru": "Диаметр",
+          "value": "296 mm"
+        },
+        {
+          "en": "Thickness",
+          "ru": "Толщина",
+          "value": "28 mm"
+        },
+        {
+          "en": "Type",
+          "ru": "Тип",
+          "value": "Ventilated / Вентилируемый"
+        }
+      ]
+    },
+    {
+      "sku": "BR-003",
+      "name_en": "Rear brake pads",
+      "name_ru": "Задние тормозные колодки",
+      "category": "brakes",
+      "brand": "Bosch",
+      "price": 17900,
+      "opening_stock": 20,
+      "fits": [
+        "elantra",
+        "rio",
+        "granta"
+      ],
+      "oem_numbers": "58302-F2A30",
+      "specs": [
+        {
+          "en": "Axle",
+          "ru": "Ось",
+          "value": "Rear / Задняя"
+        },
+        {
+          "en": "Width",
+          "ru": "Ширина",
+          "value": "99 mm"
+        }
+      ]
+    },
+    {
+      "sku": "BR-004",
+      "name_en": "Brake fluid DOT4 1L",
+      "name_ru": "Тормозная жидкость DOT4 1л",
+      "category": "brakes",
+      "brand": "Bosch",
+      "price": 4900,
+      "opening_stock": 40,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Standard",
+          "ru": "Стандарт",
+          "value": "DOT 4"
+        },
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "1 L"
+        },
+        {
+          "en": "Boiling point",
+          "ru": "Темп. кипения",
+          "value": "265 °C"
+        }
+      ]
+    },
+    {
+      "sku": "BR-005",
+      "name_en": "Front brake pads TRW",
+      "name_ru": "Передние тормозные колодки TRW",
+      "category": "brakes",
+      "brand": "TRW",
+      "price": 19900,
+      "opening_stock": 18,
+      "fits": [
+        "corolla",
+        "rav4",
+        "camry"
+      ],
+      "oem_numbers": "04465-02220",
+      "specs": [
+        {
+          "en": "Axle",
+          "ru": "Ось",
+          "value": "Front / Передняя"
+        },
+        {
+          "en": "Width",
+          "ru": "Ширина",
+          "value": "131 mm"
+        }
+      ]
+    },
+    {
+      "sku": "BR-006",
+      "name_en": "Front brake disc (pair)",
+      "name_ru": "Передние тормозные диски (пара)",
+      "category": "brakes",
+      "brand": "TRW",
+      "price": 46900,
+      "opening_stock": 6,
+      "fits": [
+        "creta",
+        "rio",
+        "accent",
+        "cerato"
+      ],
+      "oem_numbers": "51712-H5000",
+      "specs": [
+        {
+          "en": "Diameter",
+          "ru": "Диаметр",
+          "value": "256 mm"
+        },
+        {
+          "en": "Quantity",
+          "ru": "Количество",
+          "value": "2 pcs / шт"
+        }
+      ]
+    },
+    {
+      "sku": "BR-007",
+      "name_en": "Rear brake drum",
+      "name_ru": "Задний тормозной барабан",
+      "category": "brakes",
+      "brand": "TRW",
+      "price": 21900,
+      "opening_stock": 4,
+      "fits": [
+        "granta",
+        "vesta",
+        "nexia",
+        "cobalt"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Diameter",
+          "ru": "Диаметр",
+          "value": "200 mm"
+        }
+      ]
+    },
+    {
+      "sku": "BR-008",
+      "name_en": "Brake pads Land Cruiser",
+      "name_ru": "Тормозные колодки Land Cruiser",
+      "category": "brakes",
+      "brand": "Toyota Genuine",
+      "price": 42900,
+      "opening_stock": 9,
+      "fits": [
+        "lc200",
+        "prado"
+      ],
+      "oem_numbers": "04465-60320",
+      "specs": [
+        {
+          "en": "Axle",
+          "ru": "Ось",
+          "value": "Front / Передняя"
+        },
+        {
+          "en": "Original part",
+          "ru": "Оригинал",
+          "value": "Yes / Да"
+        }
+      ]
+    },
+    {
+      "sku": "OIL-001",
+      "name_en": "Castrol EDGE 5W-30 4L",
+      "name_ru": "Моторное масло Castrol EDGE 5W-30 4л",
+      "category": "engine-oil",
+      "brand": "Castrol",
+      "price": 21500,
+      "opening_stock": 30,
+      "fits": [
+        "camry",
+        "elantra",
+        "tucson",
+        "polo"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Viscosity",
+          "ru": "Вязкость",
+          "value": "5W-30"
+        },
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "4 L"
+        },
+        {
+          "en": "Type",
+          "ru": "Тип",
+          "value": "Synthetic / Синтетика"
+        }
+      ]
+    },
+    {
+      "sku": "OIL-002",
+      "name_en": "Castrol Magnatec 10W-40 4L",
+      "name_ru": "Моторное масло Castrol Magnatec 10W-40 4л",
+      "category": "engine-oil",
+      "brand": "Castrol",
+      "price": 14900,
+      "opening_stock": 25,
+      "fits": [
+        "rio",
+        "cobalt",
+        "granta",
+        "nexia"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Viscosity",
+          "ru": "Вязкость",
+          "value": "10W-40"
+        },
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "4 L"
+        },
+        {
+          "en": "Type",
+          "ru": "Тип",
+          "value": "Semi-synthetic / Полусинтетика"
+        }
+      ]
+    },
+    {
+      "sku": "OIL-003",
+      "name_en": "Antifreeze G12 5L",
+      "name_ru": "Антифриз G12 5л",
+      "category": "cooling",
+      "brand": "Castrol",
+      "price": 8900,
+      "opening_stock": 18,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Standard",
+          "ru": "Стандарт",
+          "value": "G12"
+        },
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "5 L"
+        },
+        {
+          "en": "Freezing point",
+          "ru": "Замерзает при",
+          "value": "−40 °C"
+        }
+      ]
+    },
+    {
+      "sku": "OIL-004",
+      "name_en": "Liqui Moly Top Tec 4200 5W-30 5L",
+      "name_ru": "Liqui Moly Top Tec 4200 5W-30 5л",
+      "category": "engine-oil",
+      "brand": "Liqui Moly",
+      "price": 32900,
+      "opening_stock": 14,
+      "fits": [
+        "polo",
+        "octavia",
+        "qashqai",
+        "camry"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Viscosity",
+          "ru": "Вязкость",
+          "value": "5W-30"
+        },
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "5 L"
+        },
+        {
+          "en": "Approvals",
+          "ru": "Допуски",
+          "value": "VW 504/507"
+        }
+      ]
+    },
+    {
+      "sku": "OIL-005",
+      "name_en": "Motul 8100 X-clean 5W-40 4L",
+      "name_ru": "Motul 8100 X-clean 5W-40 4л",
+      "category": "engine-oil",
+      "brand": "Motul",
+      "price": 29900,
+      "opening_stock": 12,
+      "fits": [
+        "elantra",
+        "tucson",
+        "rio",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "polo",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Viscosity",
+          "ru": "Вязкость",
+          "value": "5W-40"
+        },
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "4 L"
+        }
+      ]
+    },
+    {
+      "sku": "OIL-006",
+      "name_en": "Toyota Genuine 0W-20 4L",
+      "name_ru": "Оригинальное масло Toyota 0W-20 4л",
+      "category": "engine-oil",
+      "brand": "Toyota Genuine",
+      "price": 24900,
+      "opening_stock": 20,
+      "fits": [
+        "camry",
+        "corolla",
+        "rav4"
+      ],
+      "oem_numbers": "08880-83886",
+      "specs": [
+        {
+          "en": "Viscosity",
+          "ru": "Вязкость",
+          "value": "0W-20"
+        },
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "4 L"
+        }
+      ]
+    },
+    {
+      "sku": "OIL-007",
+      "name_en": "ATF automatic transmission fluid 1L",
+      "name_ru": "Масло для АКПП ATF 1л",
+      "category": "engine-oil",
+      "brand": "Liqui Moly",
+      "price": 6900,
+      "opening_stock": 35,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Type",
+          "ru": "Тип",
+          "value": "ATF Dexron VI"
+        },
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "1 L"
+        }
+      ]
+    },
+    {
+      "sku": "OIL-008",
+      "name_en": "Windscreen washer −30 °C 4L",
+      "name_ru": "Омывающая жидкость −30 °C 4л",
+      "category": "care",
+      "brand": "Liqui Moly",
+      "price": 3500,
+      "opening_stock": 60,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Frost protection",
+          "ru": "Не замерзает до",
+          "value": "−30 °C"
+        },
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "4 L"
+        }
+      ]
+    },
+    {
+      "sku": "FL-001",
+      "name_en": "Oil filter W 712/95",
+      "name_ru": "Масляный фильтр W 712/95",
+      "category": "filters",
+      "brand": "Mann-Filter",
+      "price": 3900,
+      "opening_stock": 50,
+      "fits": [
+        "elantra",
+        "tucson",
+        "rio"
+      ],
+      "oem_numbers": "26300-35505",
+      "specs": [
+        {
+          "en": "Height",
+          "ru": "Высота",
+          "value": "79 mm"
+        },
+        {
+          "en": "Thread",
+          "ru": "Резьба",
+          "value": "M20x1.5"
+        }
+      ]
+    },
+    {
+      "sku": "FL-002",
+      "name_en": "Air filter C 26 017",
+      "name_ru": "Воздушный фильтр C 26 017",
+      "category": "filters",
+      "brand": "Mann-Filter",
+      "price": 6500,
+      "opening_stock": 35,
+      "fits": [
+        "camry",
+        "prado"
+      ],
+      "oem_numbers": "17801-0V020",
+      "specs": [
+        {
+          "en": "Length",
+          "ru": "Длина",
+          "value": "259 mm"
+        },
+        {
+          "en": "Width",
+          "ru": "Ширина",
+          "value": "193 mm"
+        }
+      ]
+    },
+    {
+      "sku": "FL-003",
+      "name_en": "Cabin filter with carbon",
+      "name_ru": "Салонный фильтр угольный",
+      "category": "filters",
+      "brand": "Bosch",
+      "price": 5900,
+      "opening_stock": 0,
+      "fits": [
+        "camry",
+        "elantra",
+        "tucson",
+        "rio"
+      ],
+      "oem_numbers": "87139-33010",
+      "specs": [
+        {
+          "en": "Type",
+          "ru": "Тип",
+          "value": "Activated carbon / Угольный"
+        }
+      ]
+    },
+    {
+      "sku": "FL-004",
+      "name_en": "Toyota genuine oil filter",
+      "name_ru": "Оригинальный масляный фильтр Toyota",
+      "category": "filters",
+      "brand": "Toyota Genuine",
+      "price": 4500,
+      "opening_stock": 22,
+      "fits": [
+        "camry",
+        "prado",
+        "corolla",
+        "rav4"
+      ],
+      "oem_numbers": "90915-YZZE1",
+      "specs": [
+        {
+          "en": "Original part",
+          "ru": "Оригинал",
+          "value": "Yes / Да"
+        }
+      ]
+    },
+    {
+      "sku": "FL-005",
+      "name_en": "Fuel filter",
+      "name_ru": "Топливный фильтр",
+      "category": "filters",
+      "brand": "Bosch",
+      "price": 7900,
+      "opening_stock": 16,
+      "fits": [
+        "elantra",
+        "tucson",
+        "rio",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato"
+      ],
+      "oem_numbers": "31911-2E000",
+      "specs": [
+        {
+          "en": "Fuel",
+          "ru": "Топливо",
+          "value": "Petrol / Бензин"
+        }
+      ]
+    },
+    {
+      "sku": "FL-006",
+      "name_en": "Air filter Lada",
+      "name_ru": "Воздушный фильтр Lada",
+      "category": "filters",
+      "brand": "Mann-Filter",
+      "price": 2900,
+      "opening_stock": 40,
+      "fits": [
+        "granta",
+        "vesta",
+        "niva"
+      ],
+      "oem_numbers": "21120-1109080",
+      "specs": [
+        {
+          "en": "Length",
+          "ru": "Длина",
+          "value": "235 mm"
+        }
+      ]
+    },
+    {
+      "sku": "FL-007",
+      "name_en": "Cabin filter Hyundai/Kia",
+      "name_ru": "Салонный фильтр Hyundai/Kia",
+      "category": "filters",
+      "brand": "Hyundai/Kia Genuine",
+      "price": 4900,
+      "opening_stock": 30,
+      "fits": [
+        "creta",
+        "rio",
+        "accent",
+        "sportage",
+        "cerato"
+      ],
+      "oem_numbers": "97133-D3000",
+      "specs": [
+        {
+          "en": "Original part",
+          "ru": "Оригинал",
+          "value": "Yes / Да"
+        }
+      ]
+    },
+    {
+      "sku": "LT-001",
+      "name_en": "H7 X-tremeVision bulbs (2 pcs)",
+      "name_ru": "Лампы H7 X-tremeVision (2 шт)",
+      "category": "lighting",
+      "brand": "Philips",
+      "price": 11900,
+      "opening_stock": 28,
+      "fits": [
+        "elantra",
+        "rio",
+        "cobalt",
+        "polo"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Base",
+          "ru": "Цоколь",
+          "value": "H7"
+        },
+        {
+          "en": "Power",
+          "ru": "Мощность",
+          "value": "55 W"
+        },
+        {
+          "en": "Brighter",
+          "ru": "Ярче",
+          "value": "+130%"
+        }
+      ]
+    },
+    {
+      "sku": "LT-002",
+      "name_en": "LED H4 headlight kit",
+      "name_ru": "Комплект LED ламп H4",
+      "category": "lighting",
+      "brand": "Philips",
+      "price": 27900,
+      "opening_stock": 10,
+      "fits": [
+        "cobalt",
+        "granta",
+        "nexia",
+        "niva"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Base",
+          "ru": "Цоколь",
+          "value": "H4"
+        },
+        {
+          "en": "Colour temperature",
+          "ru": "Цвет. температура",
+          "value": "6000 K"
+        }
+      ]
+    },
+    {
+      "sku": "LT-003",
+      "name_en": "Osram Night Breaker H11 (2 pcs)",
+      "name_ru": "Osram Night Breaker H11 (2 шт)",
+      "category": "lighting",
+      "brand": "Osram",
+      "price": 13900,
+      "opening_stock": 22,
+      "fits": [
+        "camry",
+        "corolla",
+        "rav4",
+        "creta",
+        "sportage"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Base",
+          "ru": "Цоколь",
+          "value": "H11"
+        },
+        {
+          "en": "Power",
+          "ru": "Мощность",
+          "value": "55 W"
+        }
+      ]
+    },
+    {
+      "sku": "LT-004",
+      "name_en": "Fog lamp Hella",
+      "name_ru": "Противотуманная фара Hella",
+      "category": "lighting",
+      "brand": "Hella",
+      "price": 18900,
+      "opening_stock": 7,
+      "fits": [
+        "polo",
+        "octavia",
+        "vesta"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Side",
+          "ru": "Сторона",
+          "value": "Left/Right / Л/П"
+        }
+      ]
+    },
+    {
+      "sku": "LT-005",
+      "name_en": "W5W LED parking bulbs (2 pcs)",
+      "name_ru": "LED лампы габаритов W5W (2 шт)",
+      "category": "lighting",
+      "brand": "Osram",
+      "price": 3900,
+      "opening_stock": 45,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Base",
+          "ru": "Цоколь",
+          "value": "W5W (T10)"
+        }
+      ]
+    },
+    {
+      "sku": "SU-001",
+      "name_en": "Front shock absorber Excel-G",
+      "name_ru": "Передний амортизатор Excel-G",
+      "category": "suspension",
+      "brand": "KYB",
+      "price": 32900,
+      "opening_stock": 12,
+      "fits": [
+        "camry",
+        "elantra",
+        "tucson"
+      ],
+      "oem_numbers": "48510-06G00",
+      "specs": [
+        {
+          "en": "Axle",
+          "ru": "Ось",
+          "value": "Front / Передняя"
+        },
+        {
+          "en": "Type",
+          "ru": "Тип",
+          "value": "Gas / Газовый"
+        }
+      ]
+    },
+    {
+      "sku": "SU-002",
+      "name_en": "Rear shock absorber Excel-G",
+      "name_ru": "Задний амортизатор Excel-G",
+      "category": "suspension",
+      "brand": "KYB",
+      "price": 28900,
+      "opening_stock": 9,
+      "fits": [
+        "rio",
+        "granta",
+        "polo"
+      ],
+      "oem_numbers": "55310-H8000",
+      "specs": [
+        {
+          "en": "Axle",
+          "ru": "Ось",
+          "value": "Rear / Задняя"
+        },
+        {
+          "en": "Type",
+          "ru": "Тип",
+          "value": "Gas / Газовый"
+        }
+      ]
+    },
+    {
+      "sku": "SU-003",
+      "name_en": "Stabilizer link",
+      "name_ru": "Стойка стабилизатора",
+      "category": "suspension",
+      "brand": "Toyota Genuine",
+      "price": 9900,
+      "opening_stock": 16,
+      "fits": [
+        "camry",
+        "prado"
+      ],
+      "oem_numbers": "48820-06070",
+      "specs": [
+        {
+          "en": "Original part",
+          "ru": "Оригинал",
+          "value": "Yes / Да"
+        }
+      ]
+    },
+    {
+      "sku": "SU-004",
+      "name_en": "Front shock absorber Sachs",
+      "name_ru": "Передний амортизатор Sachs",
+      "category": "suspension",
+      "brand": "Sachs",
+      "price": 35900,
+      "opening_stock": 5,
+      "fits": [
+        "polo",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Axle",
+          "ru": "Ось",
+          "value": "Front / Передняя"
+        }
+      ]
+    },
+    {
+      "sku": "SU-005",
+      "name_en": "Lower control arm",
+      "name_ru": "Рычаг передней подвески нижний",
+      "category": "suspension",
+      "brand": "TRW",
+      "price": 27900,
+      "opening_stock": 8,
+      "fits": [
+        "creta",
+        "rio",
+        "accent"
+      ],
+      "oem_numbers": "54500-H5000",
+      "specs": [
+        {
+          "en": "Side",
+          "ru": "Сторона",
+          "value": "Left / Левый"
+        }
+      ]
+    },
+    {
+      "sku": "SU-006",
+      "name_en": "Shock absorber Land Cruiser",
+      "name_ru": "Амортизатор Land Cruiser",
+      "category": "suspension",
+      "brand": "KYB",
+      "price": 49900,
+      "opening_stock": 3,
+      "fits": [
+        "lc200",
+        "prado"
+      ],
+      "oem_numbers": "48510-69675",
+      "specs": [
+        {
+          "en": "Axle",
+          "ru": "Ось",
+          "value": "Front / Передняя"
+        }
+      ]
+    },
+    {
+      "sku": "IG-001",
+      "name_en": "NGK Iridium spark plug",
+      "name_ru": "Свеча зажигания NGK Iridium",
+      "category": "ignition",
+      "brand": "NGK",
+      "price": 5900,
+      "opening_stock": 80,
+      "fits": [
+        "camry",
+        "corolla",
+        "rav4",
+        "elantra",
+        "creta"
+      ],
+      "oem_numbers": "90919-01253",
+      "specs": [
+        {
+          "en": "Electrode",
+          "ru": "Электрод",
+          "value": "Iridium / Иридий"
+        },
+        {
+          "en": "Gap",
+          "ru": "Зазор",
+          "value": "1.1 mm"
+        }
+      ]
+    },
+    {
+      "sku": "IG-002",
+      "name_en": "Denso spark plug (4 pcs)",
+      "name_ru": "Свечи зажигания Denso (4 шт)",
+      "category": "ignition",
+      "brand": "Denso",
+      "price": 12900,
+      "opening_stock": 25,
+      "fits": [
+        "cobalt",
+        "nexia",
+        "granta",
+        "vesta",
+        "niva",
+        "rio",
+        "accent"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Quantity",
+          "ru": "Количество",
+          "value": "4 pcs / шт"
+        }
+      ]
+    },
+    {
+      "sku": "IG-003",
+      "name_en": "Ignition coil",
+      "name_ru": "Катушка зажигания",
+      "category": "ignition",
+      "brand": "Bosch",
+      "price": 24900,
+      "opening_stock": 10,
+      "fits": [
+        "elantra",
+        "tucson",
+        "rio",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato"
+      ],
+      "oem_numbers": "27301-2B010",
+      "specs": [
+        {
+          "en": "Type",
+          "ru": "Тип",
+          "value": "Pencil coil / Индивидуальная"
+        }
+      ]
+    },
+    {
+      "sku": "IG-004",
+      "name_en": "Spark plug wire set",
+      "name_ru": "Высоковольтные провода (комплект)",
+      "category": "ignition",
+      "brand": "Bosch",
+      "price": 8900,
+      "opening_stock": 14,
+      "fits": [
+        "granta",
+        "niva",
+        "nexia"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Quantity",
+          "ru": "Количество",
+          "value": "4 pcs / шт"
+        }
+      ]
+    },
+    {
+      "sku": "AC-002",
+      "name_en": "Car battery S4 60Ah",
+      "name_ru": "Аккумулятор S4 60Ач",
+      "category": "electrics",
+      "brand": "Bosch",
+      "price": 54900,
+      "opening_stock": 7,
+      "fits": [
+        "camry",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Capacity",
+          "ru": "Ёмкость",
+          "value": "60 Ah"
+        },
+        {
+          "en": "Cold cranking",
+          "ru": "Пусковой ток",
+          "value": "540 A"
+        },
+        {
+          "en": "Polarity",
+          "ru": "Полярность",
+          "value": "R+"
+        }
+      ]
+    },
+    {
+      "sku": "EL-001",
+      "name_en": "Varta Blue Dynamic 74Ah",
+      "name_ru": "Аккумулятор Varta Blue Dynamic 74Ач",
+      "category": "electrics",
+      "brand": "Varta",
+      "price": 69900,
+      "opening_stock": 6,
+      "fits": [
+        "prado",
+        "rav4",
+        "sportage",
+        "octavia"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Capacity",
+          "ru": "Ёмкость",
+          "value": "74 Ah"
+        },
+        {
+          "en": "Cold cranking",
+          "ru": "Пусковой ток",
+          "value": "680 A"
+        }
+      ]
+    },
+    {
+      "sku": "EL-002",
+      "name_en": "Varta Silver Dynamic 100Ah",
+      "name_ru": "Аккумулятор Varta Silver Dynamic 100Ач",
+      "category": "electrics",
+      "brand": "Varta",
+      "price": 98900,
+      "opening_stock": 3,
+      "fits": [
+        "lc200",
+        "prado"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Capacity",
+          "ru": "Ёмкость",
+          "value": "100 Ah"
+        },
+        {
+          "en": "Cold cranking",
+          "ru": "Пусковой ток",
+          "value": "830 A"
+        }
+      ]
+    },
+    {
+      "sku": "EL-003",
+      "name_en": "Alternator",
+      "name_ru": "Генератор",
+      "category": "electrics",
+      "brand": "Valeo",
+      "price": 129900,
+      "opening_stock": 2,
+      "fits": [
+        "camry",
+        "corolla"
+      ],
+      "oem_numbers": "27060-0V010",
+      "specs": [
+        {
+          "en": "Output",
+          "ru": "Мощность",
+          "value": "130 A"
+        }
+      ]
+    },
+    {
+      "sku": "EL-004",
+      "name_en": "Starter motor",
+      "name_ru": "Стартер",
+      "category": "electrics",
+      "brand": "Denso",
+      "price": 89900,
+      "opening_stock": 2,
+      "fits": [
+        "camry",
+        "rav4"
+      ],
+      "oem_numbers": "28100-0V030",
+      "specs": [
+        {
+          "en": "Power",
+          "ru": "Мощность",
+          "value": "1.4 kW"
+        }
+      ]
+    },
+    {
+      "sku": "EL-005",
+      "name_en": "Battery charger Bosch C3 6/12V",
+      "name_ru": "Зарядное устройство Bosch C3 6/12В",
+      "category": "electrics",
+      "brand": "Bosch",
+      "price": 29900,
+      "opening_stock": 8,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Voltage",
+          "ru": "Напряжение",
+          "value": "6 / 12 V"
+        },
+        {
+          "en": "Charging current",
+          "ru": "Ток заряда",
+          "value": "3.8 A"
+        }
+      ]
+    },
+    {
+      "sku": "CO-001",
+      "name_en": "Radiator",
+      "name_ru": "Радиатор охлаждения",
+      "category": "cooling",
+      "brand": "Valeo",
+      "price": 64900,
+      "opening_stock": 4,
+      "fits": [
+        "elantra",
+        "creta",
+        "rio"
+      ],
+      "oem_numbers": "25310-H8000",
+      "specs": [
+        {
+          "en": "Material",
+          "ru": "Материал",
+          "value": "Aluminium / Алюминий"
+        }
+      ]
+    },
+    {
+      "sku": "CO-002",
+      "name_en": "Thermostat",
+      "name_ru": "Термостат",
+      "category": "cooling",
+      "brand": "Gates",
+      "price": 11900,
+      "opening_stock": 15,
+      "fits": [
+        "camry",
+        "corolla",
+        "rav4"
+      ],
+      "oem_numbers": "90916-03129",
+      "specs": [
+        {
+          "en": "Opening temperature",
+          "ru": "Т открытия",
+          "value": "82 °C"
+        }
+      ]
+    },
+    {
+      "sku": "CO-003",
+      "name_en": "Water pump",
+      "name_ru": "Помпа (водяной насос)",
+      "category": "cooling",
+      "brand": "Gates",
+      "price": 34900,
+      "opening_stock": 6,
+      "fits": [
+        "elantra",
+        "tucson",
+        "rio",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato"
+      ],
+      "oem_numbers": "25100-2B000",
+      "specs": [
+        {
+          "en": "Drive",
+          "ru": "Привод",
+          "value": "Belt / Ремень"
+        }
+      ]
+    },
+    {
+      "sku": "CO-004",
+      "name_en": "Timing belt kit with water pump",
+      "name_ru": "Комплект ремня ГРМ с помпой",
+      "category": "cooling",
+      "brand": "Gates",
+      "price": 39900,
+      "opening_stock": 5,
+      "fits": [
+        "granta",
+        "vesta",
+        "nexia",
+        "polo"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Includes",
+          "ru": "Состав",
+          "value": "Belt + idler + water pump / Ремень + ролик + помпа"
+        }
+      ]
+    },
+    {
+      "sku": "TR-001",
+      "name_en": "Michelin X-Ice North 4 205/55 R16",
+      "name_ru": "Шина Michelin X-Ice North 4 205/55 R16",
+      "category": "tires",
+      "brand": "Michelin",
+      "price": 62900,
+      "opening_stock": 24,
+      "fits": [
+        "elantra",
+        "polo",
+        "cerato"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Season",
+          "ru": "Сезон",
+          "value": "Winter, studded / Зима, шипы"
+        },
+        {
+          "en": "Size",
+          "ru": "Размер",
+          "value": "205/55 R16"
+        }
+      ]
+    },
+    {
+      "sku": "TR-002",
+      "name_en": "Michelin Primacy 4 215/55 R17",
+      "name_ru": "Шина Michelin Primacy 4 215/55 R17",
+      "category": "tires",
+      "brand": "Michelin",
+      "price": 58900,
+      "opening_stock": 16,
+      "fits": [
+        "camry",
+        "tucson",
+        "k5"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Season",
+          "ru": "Сезон",
+          "value": "Summer / Лето"
+        },
+        {
+          "en": "Size",
+          "ru": "Размер",
+          "value": "215/55 R17"
+        }
+      ]
+    },
+    {
+      "sku": "TR-003",
+      "name_en": "Nokian Hakkapeliitta 10 225/65 R17",
+      "name_ru": "Шина Nokian Hakkapeliitta 10 225/65 R17",
+      "category": "tires",
+      "brand": "Nokian",
+      "price": 79900,
+      "opening_stock": 12,
+      "fits": [
+        "rav4",
+        "sportage",
+        "tucson",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Season",
+          "ru": "Сезон",
+          "value": "Winter, studded / Зима, шипы"
+        },
+        {
+          "en": "Size",
+          "ru": "Размер",
+          "value": "225/65 R17"
+        }
+      ]
+    },
+    {
+      "sku": "TR-004",
+      "name_en": "Continental EcoContact 6 185/65 R15",
+      "name_ru": "Шина Continental EcoContact 6 185/65 R15",
+      "category": "tires",
+      "brand": "Continental",
+      "price": 39900,
+      "opening_stock": 20,
+      "fits": [
+        "accent",
+        "rio",
+        "cobalt",
+        "nexia",
+        "granta"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Season",
+          "ru": "Сезон",
+          "value": "Summer / Лето"
+        },
+        {
+          "en": "Size",
+          "ru": "Размер",
+          "value": "185/65 R15"
+        }
+      ]
+    },
+    {
+      "sku": "TR-005",
+      "name_en": "Continental Viking 265/65 R17",
+      "name_ru": "Шина Continental Viking 265/65 R17",
+      "category": "tires",
+      "brand": "Continental",
+      "price": 89900,
+      "opening_stock": 8,
+      "fits": [
+        "prado",
+        "lc200"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Season",
+          "ru": "Сезон",
+          "value": "Winter / Зима"
+        },
+        {
+          "en": "Size",
+          "ru": "Размер",
+          "value": "265/65 R17"
+        }
+      ]
+    },
+    {
+      "sku": "BD-001",
+      "name_en": "Side mirror glass, heated",
+      "name_ru": "Стекло зеркала с подогревом",
+      "category": "body",
+      "brand": "Valeo",
+      "price": 9900,
+      "opening_stock": 12,
+      "fits": [
+        "camry",
+        "corolla"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Side",
+          "ru": "Сторона",
+          "value": "Left / Левое"
+        },
+        {
+          "en": "Heated",
+          "ru": "Подогрев",
+          "value": "Yes / Да"
+        }
+      ]
+    },
+    {
+      "sku": "BD-002",
+      "name_en": "Wiper blades Aerotwin 600/475",
+      "name_ru": "Щётки стеклоочистителя Aerotwin 600/475",
+      "category": "body",
+      "brand": "Bosch",
+      "price": 12900,
+      "opening_stock": 30,
+      "fits": [
+        "camry",
+        "elantra",
+        "tucson"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Length",
+          "ru": "Длина",
+          "value": "600 + 475 mm"
+        }
+      ]
+    },
+    {
+      "sku": "BD-003",
+      "name_en": "Front bumper grille",
+      "name_ru": "Решётка переднего бампера",
+      "category": "body",
+      "brand": "Hyundai/Kia Genuine",
+      "price": 22900,
+      "opening_stock": 4,
+      "fits": [
+        "creta"
+      ],
+      "oem_numbers": "86561-M0000",
+      "specs": [
+        {
+          "en": "Original part",
+          "ru": "Оригинал",
+          "value": "Yes / Да"
+        }
+      ]
+    },
+    {
+      "sku": "BD-004",
+      "name_en": "Rear wiper blade",
+      "name_ru": "Задняя щётка стеклоочистителя",
+      "category": "body",
+      "brand": "Valeo",
+      "price": 4900,
+      "opening_stock": 25,
+      "fits": [
+        "tucson",
+        "rav4",
+        "sportage",
+        "creta",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Length",
+          "ru": "Длина",
+          "value": "300 mm"
+        }
+      ]
+    },
+    {
+      "sku": "CA-001",
+      "name_en": "Liqui Moly engine flush",
+      "name_ru": "Промывка двигателя Liqui Moly",
+      "category": "care",
+      "brand": "Liqui Moly",
+      "price": 4900,
+      "opening_stock": 40,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "300 ml"
+        }
+      ]
+    },
+    {
+      "sku": "CA-002",
+      "name_en": "Injector cleaner",
+      "name_ru": "Очиститель инжектора",
+      "category": "care",
+      "brand": "Liqui Moly",
+      "price": 5900,
+      "opening_stock": 32,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "300 ml"
+        },
+        {
+          "en": "Treats",
+          "ru": "На бак",
+          "value": "70 L"
+        }
+      ]
+    },
+    {
+      "sku": "CA-003",
+      "name_en": "Motul car wax",
+      "name_ru": "Автомобильный воск Motul",
+      "category": "care",
+      "brand": "Motul",
+      "price": 7900,
+      "opening_stock": 20,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Volume",
+          "ru": "Объём",
+          "value": "500 ml"
+        }
+      ]
+    },
+    {
+      "sku": "AC-001",
+      "name_en": "Wiper blades Aerotwin 650/400",
+      "name_ru": "Щётки стеклоочистителя Aerotwin 650/400",
+      "category": "body",
+      "brand": "Bosch",
+      "price": 12900,
+      "opening_stock": 30,
+      "fits": [
+        "camry",
+        "elantra",
+        "tucson"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Length",
+          "ru": "Длина",
+          "value": "650 + 400 mm"
+        }
+      ]
+    },
+    {
+      "sku": "AC-003",
+      "name_en": "All-weather floor mats",
+      "name_ru": "Всесезонные коврики",
+      "category": "accessories",
+      "brand": "Toyota Genuine",
+      "price": 19900,
+      "opening_stock": 14,
+      "fits": [
+        "camry",
+        "prado"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Material",
+          "ru": "Материал",
+          "value": "Rubber / Резина"
+        },
+        {
+          "en": "Quantity",
+          "ru": "Количество",
+          "value": "4 pcs / шт"
+        }
+      ]
+    },
+    {
+      "sku": "AC-004",
+      "name_en": "Phone holder for air vent",
+      "name_ru": "Держатель телефона на дефлектор",
+      "category": "accessories",
+      "brand": "Baseus",
+      "price": 5900,
+      "opening_stock": 40,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Mount",
+          "ru": "Крепление",
+          "value": "Air vent / Дефлектор"
+        }
+      ]
+    },
+    {
+      "sku": "AC-005",
+      "name_en": "Emergency kit (triangle, first aid, extinguisher)",
+      "name_ru": "Аварийный набор (знак, аптечка, огнетушитель)",
+      "category": "accessories",
+      "brand": "AIRLINE",
+      "price": 14900,
+      "opening_stock": 18,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Includes",
+          "ru": "Состав",
+          "value": "3 items / 3 предмета"
+        }
+      ]
+    },
+    {
+      "sku": "AC-006",
+      "name_en": "Trunk organizer",
+      "name_ru": "Органайзер в багажник",
+      "category": "accessories",
+      "brand": "AIRLINE",
+      "price": 9900,
+      "opening_stock": 15,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Size",
+          "ru": "Размер",
+          "value": "60 × 30 × 25 cm"
+        }
+      ]
+    },
+    {
+      "sku": "AC-007",
+      "name_en": "Portable air compressor 35 L/min",
+      "name_ru": "Автомобильный компрессор 35 л/мин",
+      "category": "accessories",
+      "brand": "AIRLINE",
+      "price": 16900,
+      "opening_stock": 12,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Flow",
+          "ru": "Производительность",
+          "value": "35 L/min / л/мин"
+        },
+        {
+          "en": "Power",
+          "ru": "Питание",
+          "value": "12 V"
+        }
+      ]
+    },
+    {
+      "sku": "AC-008",
+      "name_en": "Jumper cables 400 A, 3 m",
+      "name_ru": "Провода прикуривания 400А, 3 м",
+      "category": "accessories",
+      "brand": "AIRLINE",
+      "price": 7900,
+      "opening_stock": 20,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Current",
+          "ru": "Ток",
+          "value": "400 A"
+        },
+        {
+          "en": "Length",
+          "ru": "Длина",
+          "value": "3 m"
+        }
+      ]
+    },
+    {
+      "sku": "AC-009",
+      "name_en": "Telescopic snow brush with ice scraper",
+      "name_ru": "Щётка-скребок для снега телескопическая",
+      "category": "accessories",
+      "brand": "AIRLINE",
+      "price": 4500,
+      "opening_stock": 35,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Length",
+          "ru": "Длина",
+          "value": "68–98 cm"
+        }
+      ]
+    },
+    {
+      "sku": "AC-010",
+      "name_en": "Car charger USB-C + USB-A 30 W",
+      "name_ru": "Автомобильное зарядное USB-C/USB-A 30 Вт",
+      "category": "accessories",
+      "brand": "Baseus",
+      "price": 6900,
+      "opening_stock": 25,
+      "fits": [
+        "camry",
+        "prado",
+        "elantra",
+        "tucson",
+        "rio",
+        "cobalt",
+        "granta",
+        "polo",
+        "corolla",
+        "rav4",
+        "lc200",
+        "accent",
+        "sonata",
+        "creta",
+        "sportage",
+        "k5",
+        "cerato",
+        "nexia",
+        "vesta",
+        "niva",
+        "octavia",
+        "qashqai"
+      ],
+      "oem_numbers": "",
+      "specs": [
+        {
+          "en": "Ports",
+          "ru": "Разъёмы",
+          "value": "USB-C + USB-A"
+        },
+        {
+          "en": "Power",
+          "ru": "Мощность",
+          "value": "30 W"
+        }
+      ]
+    }
+  ],
+  "demo_reviewers": [
+    {
+      "username": "aliya",
+      "first_name": "Aliya",
+      "last_name": "N."
+    },
+    {
+      "username": "timur",
+      "first_name": "Timur",
+      "last_name": "S."
+    },
+    {
+      "username": "dana",
+      "first_name": "Dana",
+      "last_name": "K."
+    }
+  ],
+  "demo_reviews": [
+    {
+      "sku": "BR-001",
+      "reviewer": "aliya",
+      "stars": 5,
+      "text": "Quiet and no dust. Fit my Camry 2020 perfectly."
+    },
+    {
+      "sku": "BR-001",
+      "reviewer": "timur",
+      "stars": 4,
+      "text": "Good pads, a bit pricey."
+    },
+    {
+      "sku": "BR-001",
+      "reviewer": "dana",
+      "stars": 5,
+      "text": "Отличные колодки, тормозят мягко."
+    },
+    {
+      "sku": "OIL-001",
+      "reviewer": "timur",
+      "stars": 5,
+      "text": "Engine runs smoother, using it for 2 years."
+    },
+    {
+      "sku": "OIL-001",
+      "reviewer": "dana",
+      "stars": 4,
+      "text": "Хорошее масло, но в другом магазине дешевле."
+    },
+    {
+      "sku": "FL-004",
+      "reviewer": "aliya",
+      "stars": 5,
+      "text": "Original Toyota part, exact fit."
+    },
+    {
+      "sku": "LT-001",
+      "reviewer": "dana",
+      "stars": 3,
+      "text": "Brighter than stock, but they burned out after a year."
+    },
+    {
+      "sku": "LT-001",
+      "reviewer": "timur",
+      "stars": 4,
+      "text": "Noticeably brighter at night."
+    },
+    {
+      "sku": "TR-003",
+      "reviewer": "aliya",
+      "stars": 5,
+      "text": "Best winter tires I have had. Great on ice in Astana."
+    },
+    {
+      "sku": "IG-001",
+      "reviewer": "timur",
+      "stars": 5,
+      "text": "Cold start at −25 °C without problems."
+    },
+    {
+      "sku": "AC-002",
+      "reviewer": "dana",
+      "stars": 4,
+      "text": "Started the car every morning this winter."
+    },
+    {
+      "sku": "SU-001",
+      "reviewer": "aliya",
+      "stars": 4,
+      "text": "The car is much more stable on bumps now."
+    }
+  ]
+}

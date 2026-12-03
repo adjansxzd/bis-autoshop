@@ -1,0 +1,33 @@
+digraph A {
+  graph [rankdir=TB, fontname="Inter", fontsize=20, label="BIS AutoShop — Architecture (3 tiers)", labelloc=t, pad=0.4, nodesep=0.5, ranksep=0.55, bgcolor="white"];
+  node [fontname="Inter", fontsize=12, shape=box, style="rounded,filled", fillcolor="#ffffff", color="#2b4c7e", penwidth=1.5, margin="0.2,0.12"];
+  edge [fontname="Inter", fontsize=11, color="#444444"];
+
+  user [label="Customer / Guest\n(browser, phone)", shape=box, fillcolor="#f3f4f6"];
+  staff [label="Manager / Admin\n(browser)", fillcolor="#f3f4f6"];
+
+  subgraph cluster_fe { label="Frontend · Angular 20 SPA · localhost:4200"; fontname="Inter"; fontsize=14; style="rounded,filled"; fillcolor="#fdeeee"; color="#dd0031";
+    pages [label="Pages\ncatalog · product (photo / 3D) · search\ncart & checkout · orders · account · login"];
+    svc [label="Services (signals)\nApiService · CartService (guest cart)\nAuthService (JWT, Google) · I18n EN/RU · Theme"];
+    icp [label="HTTP interceptor\nAuthorization: Bearer · Accept-Language\nshared token refresh"];
+  }
+  subgraph cluster_be { label="Backend · Django 5.2 + Django REST Framework · localhost:8000"; fontname="Inter"; fontsize=14; style="rounded,filled"; fillcolor="#eaf6ee"; color="#0c4b33";
+    api [label="REST API /api/\nJWT (SimpleJWT, rotation + blacklist)\nthrottling · CORS · Swagger /api/docs/"];
+    admin [label="Admin panel /admin/\nroles: manager / admin\nsales analytics page"];
+    apps [label="Apps (business rules in services.py)\naccounts · catalog · orders\ninventory · analytics"];
+  }
+  db [label="SQLite database\n(PostgreSQL in production)\n19 main tables", shape=cylinder, fillcolor="#e8f0fb"];
+  media [label="media/\nphotos · .glb 3D models", shape=folder, fillcolor="#fff7e0"];
+  google [label="Google Identity Services\n(optional sign-in)", fillcolor="#f3f4f6", style="rounded,filled,dashed"];
+
+  user -> pages;
+  pages -> svc -> icp;
+  {rank=same; user; staff;}
+  icp -> api [label="HTTPS · JSON (REST)", fontcolor="#1d4ed8", color="#1d4ed8", penwidth=1.6];
+  staff -> admin [label="HTML forms"];
+  api -> apps; admin -> apps;
+  apps -> db [label="Django ORM\n(transactions)"];
+  apps -> media;
+  svc -> google [style=dashed, label="ID token"];
+  api -> google [style=dashed, label="verify token\n(google-auth)", dir=back];
+}

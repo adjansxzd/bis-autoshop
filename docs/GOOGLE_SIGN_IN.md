@@ -23,7 +23,7 @@ The steps below are only needed to create a new client (e.g. for the deployed si
 
 ## 2. Give it to the backend
 
-Create the file `backend/.env` (it is git-ignored, never commit it) with one line:
+Create the file `.env` in the repository root (copy `.env.example`; it is git-ignored, never commit it) and set:
 
 ```
 GOOGLE_CLIENT_ID=1234567890-abc...apps.googleusercontent.com

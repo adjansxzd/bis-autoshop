@@ -1,11 +1,22 @@
+# Secrets and local settings (copy .env.example to .env)
+.env
+.env.*
+!.env.example
+
 # Python / Django
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-backend/db.sqlite3
-.env
+db.sqlite3
 *.log
+# files uploaded in the admin panel (demo photos/3D models come from the repository)
+src/backend/media/
+
+# Angular
+src/frontend/node_modules/
+src/frontend/dist/
+src/frontend/.angular/
 
 # IDE / OS
 .idea/
@@ -16,5 +27,6 @@ Thumbs.db
 # screenshots the Claude desktop app saves into the project folder
 Claude outputs/
 
-# uploaded product photos (seed photos live in backend/catalog/seed_images/)
-backend/media/
+# deployment build outputs
+src/backend/staticfiles/
+frontend_build.zip

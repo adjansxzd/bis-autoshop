@@ -6,14 +6,14 @@ _Testing, Analytics & Integration · owner: Altynbekova Aruzhan (24B031630)_
 
 | Level | What | Tool | How to run |
 |---|---|---|---|
-| Unit / service | Business rules: stock, statuses, delivery fee, payments, roles, analytics numbers | Django `TestCase` | `cd backend` → `python manage.py test` |
+| Unit / service | Business rules: stock, statuses, delivery fee, payments, roles, analytics numbers | Django `TestCase` | `cd src/backend` → `python manage.py test` |
 | API integration | Every endpoint the site uses, with JWT, EN/RU errors | DRF `APITestCase` | same command |
 | Admin panel | Role access, actions ("Mark as shipped", "Cancel"), filters | Django test client | same command |
 | UI / end-to-end | The main process in a real browser, both languages, both themes, phone width | Manual checklist below (run before each demo) | `start_backend.bat` + `start_frontend.bat` |
 
 Test data: `python manage.py seed` (12 categories, 22 car models, 69 parts, 3 suppliers, demo users `admin` / `manager` / `customer`, password `demo12345`, local only). Tests create their own database and media folder, so they never touch real data.
 
-## 2. Automated tests (108)
+## 2. Automated tests (116 backend + 20 frontend)
 
 | Area | Test class | Count | Covers |
 |---|---|---|---|
@@ -25,8 +25,10 @@ Test data: `python manage.py seed` (12 categories, 22 car models, 69 parts, 3 su
 | Security | `accounts.SecurityTests` | 6 | brute-force limit (429), sign-out blacklist, refresh rotation, security headers, blocked user, role can't be self-changed |
 | Warehouse | `inventory.*` (Daulet) | 20 | receipts, suppliers, journal always matches balances, no double write-off/return |
 | Analytics | `analytics.AnalyticsTests` | 3 | staff only, revenue = orders (cancelled excluded), top parts, admin page |
+| Last item in stock (Aidana) | `orders.test_last_item` | 8 | last unit: add, reject above stock, sell out, two customers one item, failed checkout keeps cart, cancel restores, no double restore |
+| Frontend (Aidana) | `cart.service.spec`, `cart.spec`, `qty-stepper.spec` | 20 | cart service, checkout form validation (phone, address), quantity stepper |
 
-**Result (26 Nov 2026): 108 tests, all passed** (`Ran 108 tests … OK`).
+**Result (3 Dec 2026): 116 backend tests + 20 frontend tests, all passed** (`Ran 116 tests … OK`, `TOTAL: 20 SUCCESS`).
 
 ## 3. Manual end-to-end checklist (before the demo)
 

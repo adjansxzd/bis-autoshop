@@ -2,9 +2,9 @@
 
 ## Part photos
 
-Every part has an **illustrative** photo of the same kind of part in `frontend/public/parts/sku/<SKU>.jpg`, taken from [Wikimedia Commons](https://commons.wikimedia.org) under free licenses (the product page labels it "Illustrative photo"; brands on a photo may differ from the product). Parts with no honest match (AC-006, CO-003, IG-004, LT-004, SU-003) show their category icon instead. Photos were resized/cropped to 800×600.
+Every part has an **illustrative** photo of the same kind of part in `src/frontend/public/parts/sku/<SKU>.jpg`, taken from [Wikimedia Commons](https://commons.wikimedia.org) under free licenses (the product page labels it "Illustrative photo"; brands on a photo may differ from the product). Parts with no honest match (AC-006, CO-003, IG-004, LT-004, SU-003) show their category icon instead. Photos were resized/cropped to 800×600.
 
-To give a part its **own** photo: upload it in the admin panel (Products → photo) or put `<SKU>.jpg` into `backend/catalog/seed_images/` and run `python manage.py seed` — an uploaded photo always wins.
+To give a part its **own** photo: upload it in the admin panel (Products → photo) or put `<SKU>.jpg` into `src/backend/catalog/seed_images/` and run `python manage.py seed` — an uploaded photo always wins.
 
 | File | Source | Author | License |
 |---|---|---|---|
@@ -75,7 +75,7 @@ To give a part its **own** photo: upload it in the admin panel (Products → pho
 
 ## Old category photos
 
-`frontend/public/parts/<category>.jpg` were the first version (one photo per category). The site no longer shows them; they can be deleted. Credits while they are in the repo:
+`src/frontend/public/parts/<category>.jpg` were the first version (one photo per category). The site no longer shows them; they can be deleted. Credits while they are in the repo:
 
 | File | Source | Author | License |
 |---|---|---|---|
@@ -94,7 +94,7 @@ To give a part its **own** photo: upload it in the admin panel (Products → pho
 
 ## 3D models
 
-Files in `backend/catalog/seed_models/` are attached to the parts by `python manage.py seed` (managers can upload more in the admin panel: Product → 3D model, `.glb`).
+Files in `src/backend/catalog/seed_models/` are attached to the parts by `python manage.py seed` (managers can upload more in the admin panel: Product → 3D model, `.glb`).
 
 | File | Part | Source | Author | License |
 |---|---|---|---|---|
