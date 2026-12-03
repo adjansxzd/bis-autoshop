@@ -166,7 +166,6 @@ const DICT: Record<string, Record<Lang, string>> = {
   'login.password': { en: 'Password', ru: 'Пароль' },
   'login.submit': { en: 'Sign in', ru: 'Войти' },
   'login.error': { en: 'Wrong username or password.', ru: 'Неверный логин или пароль.' },
-  'login.demo': { en: 'Demo account', ru: 'Демо-аккаунт' },
   'login.no_account': { en: 'New here?', ru: 'Впервые у нас?' },
   'login.create': { en: 'Create an account', ru: 'Создать аккаунт' },
   // registration

@@ -20,7 +20,6 @@ import { GoogleButton } from '../../components/google-button/google-button';
         <button class="btn block" type="submit" [disabled]="busy() || !username || !password">{{ 'login.submit' | t }}</button>
         <app-google-button [next]="next()" />
         <p class="alt">{{ 'login.no_account' | t }} <a routerLink="/register" [queryParams]="{ next: next() }">{{ 'login.create' | t }}</a></p>
-        <p class="demo">{{ 'login.demo' | t }}: <code>customer</code> / <code>demo12345</code></p>
       </form>
     </div>
   `,
@@ -30,7 +29,6 @@ import { GoogleButton } from '../../components/google-button/google-button';
     h1 { margin: 0 0 4px; font-size: 26px; font-weight: 800; }
     label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: var(--muted); input { color: var(--text); } }
     .alt { margin: 0; text-align: center; font-size: 14px; color: var(--muted); a { color: var(--accent); font-weight: 700; } }
-    .demo { margin: 4px 0 0; font-size: 13px; color: var(--muted); text-align: center; code { font-family: var(--mono); color: var(--text); } }
   `,
 })
 export class LoginPage {
