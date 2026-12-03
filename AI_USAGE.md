@@ -8,6 +8,8 @@ The course allows AI tools if we say **what the AI produced, what we checked or 
 |---|---|---|
 | **Claude** (Anthropic, Claude app / Cowork) | 24B031632 | Most of the application code (Django API, Angular pages), tests, documentation drafts, diagrams, debugging |
 | **Figma AI** (Figma "First Draft") | 24B031632 | First visual draft of the shop design ("autoshop" Figma file) |
+| **ChatGPT (GPT-6.2)** | 24B031667 | Code assistance, debugging, test design and documentation |
+| **Ollama / Qwen2.5:3b** | 24B031667 | Local customer support model |
 | _other members: add your tools here_ | | |
 
 ## Log — 24B031632 (application & development)
@@ -32,6 +34,6 @@ The course allows AI tools if we say **what the AI produced, what we checked or 
 | Student ID | Part | What AI produced | What I checked or changed | How it was tested |
 |---|---|---|---|---|
 | 24B032154 | _fill in_ | | | |
-| 24B031667 | _fill in_ | | | |
+| 24B031667 | Checkout validation, testing and AI assistant | Implementation drafts, test cases, debugging and documentation | Ran and reviewed the implementation, corrected validation, checked catalog results, responsive UI, provider failures and session reset | 28 earlier regression/unit tests, 30 new AI tests, 171 full-suite tests, manual browser checks and production build |
 | 24B031630 | _fill in_ | | | |
 | 24B031995 | _fill in_ | | | |

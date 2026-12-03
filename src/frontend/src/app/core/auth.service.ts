@@ -25,6 +25,7 @@ export class AuthService {
   private http = inject(HttpClient);
   private base = environment.apiUrl;
 
+  readonly sessionVersion = signal(0);
   readonly user = signal<User | null>(null);
   readonly isLoggedIn = computed(() => this.user() !== null);
 
@@ -99,6 +100,7 @@ export class AuthService {
   }
 
   logout() {
+    this.sessionVersion.update(v => v + 1);
     // tell the server to blacklist the refresh token (best effort), then forget both tokens
     const refresh = this.refreshToken;
     if (refresh) this.http.post(`${this.base}/auth/logout/`, { refresh }).subscribe({ error: () => {} });
@@ -108,6 +110,7 @@ export class AuthService {
   }
 
   private start(tokens: Tokens) {
+    this.sessionVersion.update(v => v + 1);
     write(ACCESS_KEY, tokens.access);
     if (tokens.refresh) write(REFRESH_KEY, tokens.refresh);
     this.loadMe();

@@ -1,0 +1,20 @@
+
+> frontend@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-CYMHHLG5.js      | main          | 561.14 kB |               133.18 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+styles-CVUWQLGG.css   | styles        |  17.87 kB |                 2.42 kB
+chunk-X7LCJJBL.js     | -             |   1.19 kB |               537 bytes
+
+                      | Initial total | 614.79 kB |               147.47 kB
+
+Lazy chunk files      | Names         |  Raw size | Estimated transfer size
+chunk-FX2JXT2O.js     | model-viewer  |   1.04 MB |               243.12 kB
+
+Application bundle generation complete. [3.965 seconds] - 2026-12-03T21:06:58.432Z
+
+Output location: <PROJECT_ROOT>/src/frontend/dist/frontend

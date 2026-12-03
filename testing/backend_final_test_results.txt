@@ -1,0 +1,227 @@
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 141 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: analytics, corsheaders, django_filters, drf_spectacular, humanize, messages, rest_framework, staticfiles, support
+  Apply all migrations: accounts, admin, auth, catalog, contenttypes, inventory, orders, sessions, token_blacklist
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying catalog.0001_initial... OK
+  Applying catalog.0002_product_product_active_created_idx... OK
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying accounts.0001_initial... OK
+  Applying accounts.0002_alter_user_managers... OK
+  Applying accounts.0003_user_address_garagecar... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying catalog.0003_product_image_product_oem_numbers_product_specs_and_more... OK
+  Applying catalog.0004_product_model_3d... OK
+  Applying orders.0001_initial... OK
+  Applying inventory.0001_initial... OK
+  Applying orders.0002_orderitem_warehouse... OK
+  Applying orders.0003_order_order_user_created_idx_and_more... OK
+  Applying inventory.0002_seed_default_warehouse_stock... OK
+  Applying inventory.0003_stockreceipt_posted_at... OK
+  Applying inventory.0004_stockreceipt_number_and_more... OK
+  Applying inventory.0005_supplier... OK
+  Applying orders.0004_order_comment_order_delivery_cost_and_more... OK
+  Applying orders.0005_kaspi_payment... OK
+  Applying sessions.0001_initial... OK
+  Applying token_blacklist.0001_initial... OK
+  Applying token_blacklist.0002_outstandingtoken_jti_hex... OK
+  Applying token_blacklist.0003_auto_20171017_2007... OK
+  Applying token_blacklist.0004_auto_20171017_2013... OK
+  Applying token_blacklist.0005_remove_outstandingtoken_jti... OK
+  Applying token_blacklist.0006_auto_20171017_2113... OK
+  Applying token_blacklist.0007_auto_20171017_2214... OK
+  Applying token_blacklist.0008_migrate_to_bigautofield... OK
+  Applying token_blacklist.0010_fix_migrate_to_bigautofield... OK
+  Applying token_blacklist.0011_linearizes_history... OK
+  Applying token_blacklist.0012_alter_outstandingtoken_user... OK
+  Applying token_blacklist.0013_alter_blacklistedtoken_options_and_more...test_cannot_register_as_manager (accounts.tests.AccountTests.test_cannot_register_as_manager) ... <VALIDATION_ROOT>/backend/.venv/lib/python3.12/site-packages/django/core/handlers/base.py:61: UserWarning: No directory at: <PROJECT_ROOT>/src/backend/staticfiles/
+  mw_instance = middleware(adapted_handler)
+ok
+test_change_password (accounts.tests.AccountTests.test_change_password) ... ok
+test_garage_add_list_delete_only_own (accounts.tests.AccountTests.test_garage_add_list_delete_only_own) ... ok
+test_refresh_token_gives_new_access (accounts.tests.AccountTests.test_refresh_token_gives_new_access) ... ok
+test_register_rejects_bad_input (accounts.tests.AccountTests.test_register_rejects_bad_input) ... ok
+test_register_returns_tokens_and_customer_role (accounts.tests.AccountTests.test_register_returns_tokens_and_customer_role) ... ok
+test_update_profile_but_not_role (accounts.tests.AccountTests.test_update_profile_but_not_role) ... ok
+test_admin_can_see_users (accounts.tests.AdminPanelRoleTests.test_admin_can_see_users) ... ok
+test_cancel_action_returns_stock (accounts.tests.AdminPanelRoleTests.test_cancel_action_returns_stock) ... ok
+test_changing_role_updates_access (accounts.tests.AdminPanelRoleTests.test_changing_role_updates_access) ... ok
+test_customer_cannot_open_admin (accounts.tests.AdminPanelRoleTests.test_customer_cannot_open_admin) ... ok
+test_customer_sees_status_set_by_manager (accounts.tests.AdminPanelRoleTests.test_customer_sees_status_set_by_manager) ... ok
+test_low_stock_filter (accounts.tests.AdminPanelRoleTests.test_low_stock_filter) ... ok
+test_manager_adds_product_and_it_appears_in_shop (accounts.tests.AdminPanelRoleTests.test_manager_adds_product_and_it_appears_in_shop) ... ok
+test_manager_can_manage_products_and_orders (accounts.tests.AdminPanelRoleTests.test_manager_can_manage_products_and_orders) ... ok
+test_manager_can_post_stock_receipts (accounts.tests.AdminPanelRoleTests.test_manager_can_post_stock_receipts) ... ok
+test_manager_cannot_see_users (accounts.tests.AdminPanelRoleTests.test_manager_cannot_see_users) ... ok
+test_mark_as_shipped_action (accounts.tests.AdminPanelRoleTests.test_mark_as_shipped_action) ... ok
+test_shipped_order_cannot_be_cancelled (accounts.tests.AdminPanelRoleTests.test_shipped_order_cannot_be_cancelled) ... ok
+test_existing_email_signs_in_same_account (accounts.tests.GoogleSignInTests.test_existing_email_signs_in_same_account) ... ok
+test_invalid_token_is_rejected (accounts.tests.GoogleSignInTests.test_invalid_token_is_rejected) ... ok
+test_new_google_user_becomes_customer_and_gets_tokens (accounts.tests.GoogleSignInTests.test_new_google_user_becomes_customer_and_gets_tokens) ... ok
+test_off_when_no_client_id (accounts.tests.GoogleSignInTests.test_off_when_no_client_id) ... ok
+test_blocked_user_cannot_sign_in (accounts.tests.SecurityTests.test_blocked_user_cannot_sign_in) ... ok
+test_customer_cannot_change_own_role (accounts.tests.SecurityTests.test_customer_cannot_change_own_role) ... ok
+test_login_is_rate_limited (accounts.tests.SecurityTests.test_login_is_rate_limited) ... ok
+test_logout_blacklists_refresh_token (accounts.tests.SecurityTests.test_logout_blacklists_refresh_token) ... ok
+test_refresh_token_rotates_and_old_one_dies (accounts.tests.SecurityTests.test_refresh_token_rotates_and_old_one_dies) ... ok
+test_security_headers (accounts.tests.SecurityTests.test_security_headers) ... ok
+test_admin_page_opens_for_staff_only (analytics.tests.AnalyticsTests.test_admin_page_opens_for_staff_only) ... ok
+test_customer_cannot_see_analytics (analytics.tests.AnalyticsTests.test_customer_cannot_see_analytics) ... ok
+test_numbers_follow_orders_and_cancelled_are_excluded (analytics.tests.AnalyticsTests.test_numbers_follow_orders_and_cancelled_are_excluded) ... ok
+test_combined_product_filters (catalog.test_filters_history.FiltersHistoryTests.test_combined_product_filters) ... ok
+test_exact_price_boundary (catalog.test_filters_history.FiltersHistoryTests.test_exact_price_boundary) ... ok
+test_invalid_price_range_is_rejected (catalog.test_filters_history.FiltersHistoryTests.test_invalid_price_range_is_rejected) ... ok
+test_order_search_combined_with_status (catalog.test_filters_history.FiltersHistoryTests.test_order_search_combined_with_status) ... ok
+test_order_search_no_results (catalog.test_filters_history.FiltersHistoryTests.test_order_search_no_results) ... ok
+test_cancelled_order_does_not_allow_review (catalog.tests.CatalogTests.test_cancelled_order_does_not_allow_review) ... ok
+test_edit_own_review_but_not_others (catalog.tests.CatalogTests.test_edit_own_review_but_not_others) ... ok
+test_manager_can_delete_any_review (catalog.tests.CatalogTests.test_manager_can_delete_any_review) ... ok
+test_only_buyers_can_review_once (catalog.tests.CatalogTests.test_only_buyers_can_review_once) ... ok
+test_photo_url_is_absolute (catalog.tests.CatalogTests.test_photo_url_is_absolute) ... ok
+test_price_range_and_filter (catalog.tests.CatalogTests.test_price_range_and_filter) ... ok
+test_product_has_specs_oem_and_rating (catalog.tests.CatalogTests.test_product_has_specs_oem_and_rating) ... ok
+test_reviews_are_public_with_summary (catalog.tests.CatalogTests.test_reviews_are_public_with_summary) ... ok
+test_search_by_oem_number (catalog.tests.CatalogTests.test_search_by_oem_number) ... ok
+test_search_my_orders (catalog.tests.CatalogTests.test_search_my_orders) ... ok
+test_sort_by_rating (catalog.tests.CatalogTests.test_sort_by_rating) ... ok
+test_only_binary_gltf_is_accepted (catalog.tests.Product3DModelTests.test_only_binary_gltf_is_accepted) ... ok
+test_seeded_parts_have_a_3d_model_in_the_api (catalog.tests.Product3DModelTests.test_seeded_parts_have_a_3d_model_in_the_api) ... ok
+test_seed_balances_match_journal (inventory.tests.SeedTests.test_seed_balances_match_journal) ... ok
+test_seed_rerun_keeps_stock_after_sales (inventory.tests.SeedTests.test_seed_rerun_keeps_stock_after_sales) ... ok
+test_seed_reset_works_with_orders_and_stock (inventory.tests.SeedTests.test_seed_reset_works_with_orders_and_stock) ... ok
+test_db_blocks_negative_balance (inventory.tests.StockReceiptTests.test_db_blocks_negative_balance) ... ok
+test_db_blocks_second_return_for_same_order_line (inventory.tests.StockReceiptTests.test_db_blocks_second_return_for_same_order_line) ... ok
+test_empty_receipt_cannot_be_posted (inventory.tests.StockReceiptTests.test_empty_receipt_cannot_be_posted) ... ok
+test_product_created_with_stock_gets_journal_entry (inventory.tests.StockReceiptTests.test_product_created_with_stock_gets_journal_entry) ... ok
+test_receipt_creates_missing_warehouse_row (inventory.tests.StockReceiptTests.test_receipt_creates_missing_warehouse_row) ... ok
+test_receiving_stock_increases_balance_and_records_movement (inventory.tests.StockReceiptTests.test_receiving_stock_increases_balance_and_records_movement) ... ok
+test_reposting_receipt_does_not_duplicate_stock_or_movement (inventory.tests.StockReceiptTests.test_reposting_receipt_does_not_duplicate_stock_or_movement) ... ok
+test_same_product_twice_in_one_receipt_is_rejected_by_db (inventory.tests.StockReceiptTests.test_same_product_twice_in_one_receipt_is_rejected_by_db) ... ok
+test_every_category_has_a_supplier (inventory.tests.SupplierTests.test_every_category_has_a_supplier) ... ok
+test_inactive_supplier_is_not_offered_in_receipt_form (inventory.tests.SupplierTests.test_inactive_supplier_is_not_offered_in_receipt_form) ... ok
+test_opening_stock_comes_in_one_posted_receipt_per_supplier (inventory.tests.SupplierTests.test_opening_stock_comes_in_one_posted_receipt_per_supplier) ... ok
+test_receipt_with_supplier_is_posted (inventory.tests.SupplierTests.test_receipt_with_supplier_is_posted) ... ok
+test_receipt_without_supplier_is_posted (inventory.tests.SupplierTests.test_receipt_without_supplier_is_posted) ... ok
+test_seed_balances_match_journal (inventory.tests.SupplierTests.test_seed_balances_match_journal) ... ok
+test_seed_creates_suppliers_with_contacts (inventory.tests.SupplierTests.test_seed_creates_suppliers_with_contacts) ... ok
+test_seed_rerun_creates_no_duplicates (inventory.tests.SupplierTests.test_seed_rerun_creates_no_duplicates) ... ok
+test_supplier_with_receipts_cannot_be_deleted (inventory.tests.SupplierTests.test_supplier_with_receipts_cannot_be_deleted) ... ok
+test_01_add_last_item (orders.test_last_item.LastItemTests.test_01_add_last_item) ... ok
+test_02_reject_quantity_above_stock (orders.test_last_item.LastItemTests.test_02_reject_quantity_above_stock) ... ok
+test_03_purchase_reduces_stock_to_zero (orders.test_last_item.LastItemTests.test_03_purchase_reduces_stock_to_zero) ... ok
+test_04_cannot_add_after_sellout (orders.test_last_item.LastItemTests.test_04_cannot_add_after_sellout) ... ok
+test_05_two_customers_one_item (orders.test_last_item.LastItemTests.test_05_two_customers_one_item) ... ok
+test_06_failed_checkout_preserves_cart (orders.test_last_item.LastItemTests.test_06_failed_checkout_preserves_cart) ... ok
+test_07_cancellation_restores_last_item (orders.test_last_item.LastItemTests.test_07_cancellation_restores_last_item) ... ok
+test_08_repeated_cancel_does_not_duplicate_stock (orders.test_last_item.LastItemTests.test_08_repeated_cancel_does_not_duplicate_stock) ... ok
+test_cannot_cancel_after_shipping_or_someone_elses_order (orders.tests.OrderProcessTests.test_cannot_cancel_after_shipping_or_someone_elses_order) ... ok
+test_card_payment_flow_with_history (orders.tests.OrderProcessTests.test_card_payment_flow_with_history) ... ok
+test_cash_order_cannot_be_paid_online (orders.tests.OrderProcessTests.test_cash_order_cannot_be_paid_online) ... ok
+test_courier_fee_and_free_delivery (orders.tests.OrderProcessTests.test_courier_fee_and_free_delivery) ... ok
+test_courier_requires_address (orders.tests.OrderProcessTests.test_courier_requires_address) ... ok
+test_customer_cancels_and_stock_returns (orders.tests.OrderProcessTests.test_customer_cancels_and_stock_returns) ... ok
+test_delivery_options_endpoint (orders.tests.OrderProcessTests.test_delivery_options_endpoint) ... ok
+test_error_messages_follow_the_site_language (orders.tests.OrderProcessTests.test_error_messages_follow_the_site_language) ... ok
+test_kaspi_qr_payment_and_refund_note (orders.tests.OrderProcessTests.test_kaspi_qr_payment_and_refund_note) ... ok
+test_pickup_needs_no_address_and_is_free (orders.tests.OrderProcessTests.test_pickup_needs_no_address_and_is_free) ... ok
+test_rejected_add_leaves_no_empty_cart_line (orders.tests.OrderProcessTests.test_rejected_add_leaves_no_empty_cart_line)
+Regression: asking for more than in stock used to leave a 0-quantity line that broke checkout. ... ok
+test_reorder_puts_items_back_in_cart (orders.tests.OrderProcessTests.test_reorder_puts_items_back_in_cart) ... ok
+test_cancel_after_shipping_is_rejected (orders.tests.ShopFlowTests.test_cancel_after_shipping_is_rejected) ... ok
+test_cancel_in_django_admin_returns_stock (orders.tests.ShopFlowTests.test_cancel_in_django_admin_returns_stock) ... ok
+test_cancel_paid_order_returns_stock (orders.tests.ShopFlowTests.test_cancel_paid_order_returns_stock) ... ok
+test_cancelled_order_cannot_be_reopened (orders.tests.ShopFlowTests.test_cancelled_order_cannot_be_reopened) ... ok
+test_cancelling_order_restores_product_total (orders.tests.ShopFlowTests.test_cancelling_order_restores_product_total) ... ok
+test_cancelling_order_returns_stock (orders.tests.ShopFlowTests.test_cancelling_order_returns_stock) ... ok
+test_cannot_add_more_than_stock (orders.tests.ShopFlowTests.test_cannot_add_more_than_stock) ... ok
+test_cart_availability_uses_warehouse_stock (orders.tests.ShopFlowTests.test_cart_availability_uses_warehouse_stock) ... ok
+test_cart_to_order_flow_reduces_stock (orders.tests.ShopFlowTests.test_cart_to_order_flow_reduces_stock) ... ok
+test_catalog_is_public_and_paginated (orders.tests.ShopFlowTests.test_catalog_is_public_and_paginated) ... ok
+test_changing_quantity_above_stock_is_rejected (orders.tests.ShopFlowTests.test_changing_quantity_above_stock_is_rejected) ... ok
+test_checkout_empty_cart_fails (orders.tests.ShopFlowTests.test_checkout_empty_cart_fails) ... ok
+test_checkout_insufficient_warehouse_stock_rolls_back (orders.tests.ShopFlowTests.test_checkout_insufficient_warehouse_stock_rolls_back) ... ok
+test_checkout_product_without_warehouse_row_fails (orders.tests.ShopFlowTests.test_checkout_product_without_warehouse_row_fails) ... ok
+test_customer_cannot_create_product (orders.tests.ShopFlowTests.test_customer_cannot_create_product) ... ok
+test_customer_sees_only_own_orders (orders.tests.ShopFlowTests.test_customer_sees_only_own_orders) ... ok
+test_django_admin_rejects_cancel_after_shipping (orders.tests.ShopFlowTests.test_django_admin_rejects_cancel_after_shipping) ... ok
+test_filter_by_category_and_car (orders.tests.ShopFlowTests.test_filter_by_category_and_car) ... ok
+test_global_search_returns_three_entity_types (orders.tests.ShopFlowTests.test_global_search_returns_three_entity_types) ... ok
+test_health (orders.tests.ShopFlowTests.test_health) ... ok
+test_in_stock_filter_uses_warehouse_stock (orders.tests.ShopFlowTests.test_in_stock_filter_uses_warehouse_stock) ... ok
+test_manager_can_create_product (orders.tests.ShopFlowTests.test_manager_can_create_product) ... ok
+test_new_product_gets_empty_main_warehouse_row (orders.tests.ShopFlowTests.test_new_product_gets_empty_main_warehouse_row) ... ok
+test_one_order_can_hold_several_products (orders.tests.ShopFlowTests.test_one_order_can_hold_several_products) ... ok
+test_out_of_stock_product_cannot_be_added (orders.tests.ShopFlowTests.test_out_of_stock_product_cannot_be_added) ... ok
+test_product_stock_is_read_only_in_api (orders.tests.ShopFlowTests.test_product_stock_is_read_only_in_api) ... ok
+test_register_new_user (orders.tests.ShopFlowTests.test_register_new_user) ... ok
+test_repeated_cancellation_does_not_return_stock_twice (orders.tests.ShopFlowTests.test_repeated_cancellation_does_not_return_stock_twice) ... ok
+test_shortage_in_one_line_rolls_back_whole_checkout (orders.tests.ShopFlowTests.test_shortage_in_one_line_rolls_back_whole_checkout) ... ok
+test_status_cannot_go_back (orders.tests.ShopFlowTests.test_status_cannot_go_back) ... ok
+test_user_can_place_several_orders (orders.tests.ShopFlowTests.test_user_can_place_several_orders) ... ok
+test_01_valid_ai_request (support.tests.SupportAssistantTests.test_01_valid_ai_request) ... ok
+test_02_empty_message (support.tests.SupportAssistantTests.test_02_empty_message) ... ok
+test_03_message_too_long (support.tests.SupportAssistantTests.test_03_message_too_long) ... ok
+test_04_invalid_language (support.tests.SupportAssistantTests.test_04_invalid_language) ... ok
+test_05_invalid_history_role (support.tests.SupportAssistantTests.test_05_invalid_history_role) ... ok
+test_06_compatible_products (support.tests.SupportAssistantTests.test_06_compatible_products) ... ok
+test_07_budget_filtering (support.tests.SupportAssistantTests.test_07_budget_filtering) ... ok
+test_08_out_of_stock_excluded (support.tests.SupportAssistantTests.test_08_out_of_stock_excluded) ... ok
+test_09_inactive_product_excluded (support.tests.SupportAssistantTests.test_09_inactive_product_excluded) ... ok
+test_10_category_suggestions (support.tests.SupportAssistantTests.test_10_category_suggestions) ... ok
+test_11_product_comparison (support.tests.SupportAssistantTests.test_11_product_comparison) ... ok
+test_12_unknown_product (support.tests.SupportAssistantTests.test_12_unknown_product) ... ok
+test_13_invalid_ai_product_ids (support.tests.SupportAssistantTests.test_13_invalid_ai_product_ids) ... ok
+test_14_provider_failure (support.tests.SupportAssistantTests.test_14_provider_failure) ... AI provider unavailable
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>/src/backend/support/views.py", line 206, in post
+    result = generate_answer(
+             ^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+requests.exceptions.ConnectionError: Simulated Ollama outage
+ok
+test_15_manager_request (support.tests.SupportAssistantTests.test_15_manager_request) ... ok
+test_16_delivery_information (support.tests.SupportAssistantTests.test_16_delivery_information) ... ok
+test_17_russian_response (support.tests.SupportAssistantTests.test_17_russian_response) ... ok
+test_18_invalid_ai_response (support.tests.SupportAssistantTests.test_18_invalid_ai_response) ... AI provider unavailable
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>/src/backend/support/views.py", line 214, in post
+    pk for pk in result["product_ids"]
+                 ~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'product_ids'
+ok
+test_19_history_limit (support.tests.SupportAssistantTests.test_19_history_limit) ... ok
+test_20_request_throttling (support.tests.SupportAssistantTests.test_20_request_throttling) ... ok
+
+----------------------------------------------------------------------
+Ran 141 tests in 25.600s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).
