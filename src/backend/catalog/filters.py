@@ -1,9 +1,26 @@
 import django_filters
+from django import forms
 from django.db.models import Exists, OuterRef
 
 from .models import Product
 from inventory.models import WarehouseStock
 from inventory.constants import MAIN_WAREHOUSE_NAME
+
+
+class ProductFilterForm(forms.Form):
+    def clean(self):
+        cleaned = super().clean()
+        minimum = cleaned.get("min_price")
+        maximum = cleaned.get("max_price")
+
+        if minimum is not None and maximum is not None:
+            if minimum > maximum:
+                self.add_error(
+                    "max_price",
+                    "Maximum price must be greater than or equal to minimum price."
+                )
+
+        return cleaned
 
 
 class ProductFilter(django_filters.FilterSet):
@@ -17,6 +34,7 @@ class ProductFilter(django_filters.FilterSet):
 
     class Meta:
         model = Product
+        form = ProductFilterForm
         fields = ["category", "brand", "car", "min_price", "max_price", "in_stock"]
 
     def filter_in_stock(self, queryset, name, value):
