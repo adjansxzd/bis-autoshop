@@ -97,3 +97,6 @@ msgstr "Введите корректный номер телефона."
 
 msgid "Enter the phone number."
 msgstr "Укажите номер телефона."
+
+msgid "Maximum price must be greater than or equal to minimum price."
+msgstr "Максимальная цена должна быть не меньше минимальной."

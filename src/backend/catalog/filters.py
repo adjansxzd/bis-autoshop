@@ -1,5 +1,6 @@
 import django_filters
 from django import forms
+from django.utils.translation import gettext as _
 from django.db.models import Exists, OuterRef
 
 from .models import Product
@@ -17,7 +18,7 @@ class ProductFilterForm(forms.Form):
             if minimum > maximum:
                 self.add_error(
                     "max_price",
-                    "Maximum price must be greater than or equal to minimum price."
+                    _("Maximum price must be greater than or equal to minimum price.")
                 )
 
         return cleaned
