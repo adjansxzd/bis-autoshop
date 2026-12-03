@@ -1,3 +1,4 @@
+import { SupportChat } from './components/support-chat/support-chat';
 import { Component } from '@angular/core';
 import { RouterLink, RouterOutlet } from '@angular/router';
 
@@ -6,7 +7,7 @@ import { TPipe } from './shared/t.pipe';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, Header, TPipe],
+  imports: [RouterOutlet, RouterLink, Header, TPipe, SupportChat],
   template: `
     <app-header />
     <main class="page"><router-outlet /></main>
@@ -32,6 +33,7 @@ import { TPipe } from './shared/t.pipe';
         </ul>
       </div>
     </footer>
+    <app-support-chat />
   `,
   styles: `
     :host { display: flex; flex-direction: column; min-height: 100vh; }

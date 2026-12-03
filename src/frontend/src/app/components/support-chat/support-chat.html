@@ -1,0 +1,251 @@
+@if (!opened()) {
+  <button class="ai-launcher" (click)="toggle()"
+          [attr.aria-label]="tr('Открыть AI-ассистента', 'Open AI assistant')">
+    <svg viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="1.8">
+      <path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/>
+      <path d="M20 2v4M18 4h4"/>
+    </svg>
+    <span>{{ tr('Спросить AI', 'Ask AI') }}</span>
+  </button>
+}
+
+@if (opened()) {
+  <section class="ai-panel" [class.expanded]="expanded()"
+           aria-label="AutoShop AI">
+
+    <header class="ai-header">
+      <div class="ai-logo">✦</div>
+
+      <div class="ai-heading">
+        <strong>AutoShop AI</strong>
+        <small>{{ tr('Интеллектуальный помощник', 'Intelligent shopping assistant') }}</small>
+      </div>
+
+      <button class="icon-btn" (click)="newChat()"
+              [disabled]="loading()"
+              [attr.aria-label]="tr('Новый чат', 'New chat')">＋</button>
+
+      <button class="icon-btn expand-btn"
+              (click)="expanded.set(!expanded())"
+              [attr.aria-label]="tr('Размер окна', 'Resize chat')">⛶</button>
+
+      <button class="icon-btn" (click)="toggle()"
+              [attr.aria-label]="tr('Закрыть', 'Close')">×</button>
+    </header>
+
+    <div class="ai-messages" #messagesArea>
+
+      @if (messages().length === 0) {
+        <div class="welcome">
+          <div class="welcome-logo">✦</div>
+          <h2>{{ tr('Ваш автомобиль. Ваш помощник.', 'Your car. Your assistant.') }}</h2>
+          <p>{{ tr(
+            'Помогу найти запчасти, сравнить товары и ответить на вопросы о магазине.',
+            'Find the right parts, compare products and get intelligent assistance.'
+          ) }}</p>
+        </div>
+
+        <div class="quick-actions">
+          @for (action of actions(); track action.title) {
+            <button (click)="send(action.prompt)">
+              <span class="action-icon">{{ action.icon }}</span>
+              <span>{{ action.title }}</span>
+            </button>
+          }
+        </div>
+      }
+
+      @for (message of messages(); track $index; let i = $index) {
+        <div class="message-row" [class.user]="message.role === 'user'">
+
+          @if (message.role === 'assistant') {
+            <div class="avatar">✦</div>
+          }
+
+          <div class="message-content">
+            <div class="bubble">{{ message.content }}</div>
+
+            @if (message.response; as response) {
+
+              @if (response.comparison && response.products.length > 1) {
+                <div class="comparison-card">
+                  <strong>
+                    {{ tr('Сравнение товаров', 'Product comparison') }}
+                  </strong>
+
+                  <div class="comparison-scroll">
+                    <table>
+                      <thead>
+                        <tr>
+                          <th>{{ tr('Параметр', 'Feature') }}</th>
+                          @for (p of response.products; track p.id) {
+                            <th>{{ p.sku }}</th>
+                          }
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <td>{{ tr('Товар', 'Product') }}</td>
+                          @for (p of response.products; track p.id) {
+                            <td>{{ ru() ? p.name_ru : p.name_en }}</td>
+                          }
+                        </tr>
+                        <tr>
+                          <td>{{ tr('Цена', 'Price') }}</td>
+                          @for (p of response.products; track p.id) {
+                            <td>{{ p.price | kzt }}</td>
+                          }
+                        </tr>
+                        <tr>
+                          <td>{{ tr('Остаток', 'Stock') }}</td>
+                          @for (p of response.products; track p.id) {
+                            <td>{{ p.stock }}</td>
+                          }
+                        </tr>
+                        <tr>
+                          <td>{{ tr('Бренд', 'Brand') }}</td>
+                          @for (p of response.products; track p.id) {
+                            <td>{{ p.brand.name }}</td>
+                          }
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              }
+
+              @if (response.suggestions?.length) {
+                <div class="smart-suggestions">
+                  <small>
+                    {{ tr('Уточнить поиск', 'Refine your search') }}
+                  </small>
+
+                  <div class="suggestion-buttons">
+                    @for (item of response.suggestions; track item.label) {
+                      <button
+                        [disabled]="loading()"
+                        (click)="send(item.prompt)">
+                        {{ item.label }}
+                        <span>→</span>
+                      </button>
+                    }
+                  </div>
+                </div>
+              }
+
+              @for (product of response.products; track product.id) {
+                <a class="product-result"
+                   [routerLink]="['/product', product.id]"
+                   (click)="opened.set(false)">
+
+                  
+                  <div class="product-photo">
+                    <app-part-photo
+                      [product]="product"
+                      [alt]="ru() ? product.name_ru : product.name_en" />
+                  </div>
+
+                  <div class="product-info">
+                    <small>{{ product.brand.name }} · {{ product.sku }}</small>
+                    <strong>{{ ru() ? product.name_ru : product.name_en }}</strong>
+
+                    <span class="stock" [class.unavailable]="!product.in_stock">
+                      {{ product.in_stock
+                        ? tr('В наличии', 'In stock')
+                        : tr('Нет в наличии', 'Out of stock') }}
+                    </span>
+
+                    <b>{{ product.price | kzt }}</b>
+                    <span class="view-product">
+                      {{ tr('Подробнее', 'View product') }} →
+                    </span>
+                  </div>
+                </a>
+              }
+            }
+
+            @if (message.role === 'assistant') {
+              <div class="feedback">
+                <button (click)="copy(message.content)"
+                        [attr.aria-label]="tr('Копировать', 'Copy')">
+                  <svg width="16" height="16"
+                       viewBox="0 0 24 24"
+                       fill="none"
+                       stroke="currentColor"
+                       stroke-width="1.8"
+                       stroke-linecap="round"
+                       stroke-linejoin="round">
+                    <rect x="8" y="8" width="12" height="12" rx="2"/>
+                    <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>
+                  </svg>
+                </button>
+
+                <button (click)="rate(i, 'up')"
+                        [class.selected]="message.feedback === 'up'"
+                        [attr.aria-label]="tr('Ответ помог', 'Helpful')">👍</button>
+
+                <button (click)="rate(i, 'down')"
+                        [class.selected]="message.feedback === 'down'"
+                        [attr.aria-label]="tr('Ответ не помог', 'Not helpful')">👎</button>
+              </div>
+            }
+          </div>
+        </div>
+      }
+
+      @if (loading()) {
+        <div class="typing">
+          <span></span><span></span><span></span>
+          <small>{{ tr('Готовлю ответ...', 'Preparing an answer...') }}</small>
+        </div>
+      }
+
+      @if (managerVisible()) {
+        <div class="manager-card">
+          <div class="manager-icon">☏</div>
+          <strong>{{ tr('Помощь менеджера', 'Human support') }}</strong>
+          <p>{{ tr(
+            'Если вопрос остался нерешённым, свяжитесь с менеджером.',
+            'If your question remains unresolved, contact our manager.'
+          ) }}</p>
+          <a href="tel:+77273552020">+7 727 355 20 20</a>
+          <small>{{ tr('Пн–Сб, 09:00–20:00', 'Mon–Sat, 09:00–20:00') }}</small>
+        </div>
+      }
+    </div>
+
+    <div class="composer-area">
+      @if (garage.label()) {
+        <div class="vehicle-chip">🚘 {{ garage.label() }}</div>
+      }
+
+      <div class="composer">
+        <textarea
+          [(ngModel)]="draft"
+          (keydown.enter)="onEnter($event)"
+          maxlength="2000"
+          rows="2"
+          [attr.aria-label]="tr('Сообщение', 'Message')"
+          [placeholder]="tr('Спросите AutoShop AI...', 'Ask AutoShop AI...')">
+        </textarea>
+
+        <button class="send-btn"
+                (click)="send()"
+                [disabled]="!draft.trim() || loading()"
+                [attr.aria-label]="tr('Отправить', 'Send')">↑</button>
+      </div>
+
+      <button class="manager-link" (click)="showManager()">
+        ☏ {{ tr('Связаться с менеджером', 'Contact a manager') }}
+      </button>
+
+      <div class="ai-disclaimer">
+        {{ tr(
+          'ИИ может ошибаться. Проверяйте совместимость.',
+          'AI can make mistakes. Verify compatibility.'
+        ) }}
+      </div>
+    </div>
+  </section>
+}
