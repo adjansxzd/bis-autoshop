@@ -15,7 +15,7 @@
 |---|---|---|
 | 24B031632 | [adjansxzd](https://github.com/adjansxzd) | Application & development: Django REST API (accounts, JWT, Google sign-in, catalog, search, cart, checkout, order process, Kaspi QR demo payment), roles in the admin panel, connecting the Angular frontend to the API, security settings; AI-assisted, see [AI_USAGE.md](AI_USAGE.md) |
 | 24B032154 | [dkonakbayev](https://github.com/dkonakbayev) | Data & database: `inventory` app — warehouses, stock balances, stock receipts, stock journal, suppliers table, checkout integration and warehouse tests (PRs #1–#3) |
-| 24B031667 | [Aidanagit666](https://github.com/Aidanagit666) | Systems analysis & testing: phone/address validation at checkout, 20 frontend unit tests, 8 regression tests, test reports and evidence in [`testing/`](testing/) |
+| 24B031667 | [Aidanagit666](https://github.com/Aidanagit666) | Systems analysis & testing: checkout validation, 20 frontend unit tests, 8 last-item regression tests, test reports, mobile verification, AI Support Assistant with Ollama, 20 backend and 10 frontend AI tests |
 | 24B031630 | [Altynbekoova](https://github.com/Altynbekoova) | Testing & analytics: server-side check of the price range in the catalog filter, cancelling outdated requests in the order search, 5 regression tests for filters and purchase history ([PR #5](https://github.com/adjansxzd/bis-autoshop/pull/5)) |
 | 24B031995 | [Salauatov](https://github.com/Salauatov) | Architecture & security: _to be filled in by the student_ |
 
@@ -82,8 +82,8 @@ Step-by-step for PythonAnywhere (free): [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
 ### Tests
 
 ```bash
-cd src/backend && python manage.py test        # 116 tests
-cd src/frontend && npx ng test --watch=false   # 20 tests
+cd src/backend && python manage.py test        # 141 tests
+cd src/frontend && npx ng test --watch=false   # 30 tests
 ```
 
 ## Repository structure
@@ -113,3 +113,19 @@ No passwords or API keys are stored in the repository. The Google OAuth **client
 | [docs/04_DIAGRAMS.md](docs/04_DIAGRAMS.md) | use-case, ER and architecture diagrams |
 | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) | how to put the project on PythonAnywhere |
 | [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) · [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · [docs/SECURITY.md](docs/SECURITY.md) · [docs/TEST_PLAN.md](docs/TEST_PLAN.md) · [docs/API.md](docs/API.md) | requirements, architecture, security, test plan, API reference |
+
+## AI Support Assistant
+
+The shop includes an AI-powered customer support assistant
+using Ollama and Qwen2.5:3b.
+
+Features include product recommendations, budget filtering,
+catalog compatibility, product comparisons, bilingual support,
+responsive chat and manager contact guidance.
+
+The AI model runs locally. Public LLM deployment is not configured.
+
+Final verification: 141 backend tests and 30 frontend tests passed.
+Production build passed.
+
+See [AI Support Assistant documentation](docs/AI_SUPPORT_ASSISTANT.md).

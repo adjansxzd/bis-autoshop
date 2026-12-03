@@ -1,0 +1,105 @@
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+Found 20 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: analytics, corsheaders, django_filters, drf_spectacular, humanize, messages, rest_framework, staticfiles, support
+  Apply all migrations: accounts, admin, auth, catalog, contenttypes, inventory, orders, sessions, token_blacklist
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying catalog.0001_initial... OK
+  Applying catalog.0002_product_product_active_created_idx... OK
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying accounts.0001_initial... OK
+  Applying accounts.0002_alter_user_managers... OK
+  Applying accounts.0003_user_address_garagecar... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying catalog.0003_product_image_product_oem_numbers_product_specs_and_more... OK
+  Applying catalog.0004_product_model_3d... OK
+  Applying orders.0001_initial... OK
+  Applying inventory.0001_initial... OK
+  Applying orders.0002_orderitem_warehouse... OK
+  Applying orders.0003_order_order_user_created_idx_and_more... OK
+  Applying inventory.0002_seed_default_warehouse_stock... OK
+  Applying inventory.0003_stockreceipt_posted_at... OK
+  Applying inventory.0004_stockreceipt_number_and_more... OK
+  Applying inventory.0005_supplier... OK
+  Applying orders.0004_order_comment_order_delivery_cost_and_more... OK
+  Applying orders.0005_kaspi_payment... OK
+  Applying sessions.0001_initial... OK
+  Applying token_blacklist.0001_initial... OK
+  Applying token_blacklist.0002_outstandingtoken_jti_hex... OK
+  Applying token_blacklist.0003_auto_20171017_2007... OK
+  Applying token_blacklist.0004_auto_20171017_2013... OK
+  Applying token_blacklist.0005_remove_outstandingtoken_jti... OK
+  Applying token_blacklist.0006_auto_20171017_2113... OK
+  Applying token_blacklist.0007_auto_20171017_2214... OK
+  Applying token_blacklist.0008_migrate_to_bigautofield... OK
+  Applying token_blacklist.0010_fix_migrate_to_bigautofield... OK
+  Applying token_blacklist.0011_linearizes_history... OK
+  Applying token_blacklist.0012_alter_outstandingtoken_user... OK
+  Applying token_blacklist.0013_alter_blacklistedtoken_options_and_more...test_01_valid_ai_request (support.tests.SupportAssistantTests.test_01_valid_ai_request) ... <VALIDATION_ROOT>/backend/.venv/lib/python3.12/site-packages/django/core/handlers/base.py:61: UserWarning: No directory at: <PROJECT_ROOT>/src/backend/staticfiles/
+  mw_instance = middleware(adapted_handler)
+ok
+test_02_empty_message (support.tests.SupportAssistantTests.test_02_empty_message) ... ok
+test_03_message_too_long (support.tests.SupportAssistantTests.test_03_message_too_long) ... ok
+test_04_invalid_language (support.tests.SupportAssistantTests.test_04_invalid_language) ... ok
+test_05_invalid_history_role (support.tests.SupportAssistantTests.test_05_invalid_history_role) ... ok
+test_06_compatible_products (support.tests.SupportAssistantTests.test_06_compatible_products) ... ok
+test_07_budget_filtering (support.tests.SupportAssistantTests.test_07_budget_filtering) ... ok
+test_08_out_of_stock_excluded (support.tests.SupportAssistantTests.test_08_out_of_stock_excluded) ... ok
+test_09_inactive_product_excluded (support.tests.SupportAssistantTests.test_09_inactive_product_excluded) ... ok
+test_10_category_suggestions (support.tests.SupportAssistantTests.test_10_category_suggestions) ... ok
+test_11_product_comparison (support.tests.SupportAssistantTests.test_11_product_comparison) ... ok
+test_12_unknown_product (support.tests.SupportAssistantTests.test_12_unknown_product) ... ok
+test_13_invalid_ai_product_ids (support.tests.SupportAssistantTests.test_13_invalid_ai_product_ids) ... ok
+test_14_provider_failure (support.tests.SupportAssistantTests.test_14_provider_failure) ... AI provider unavailable
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>/src/backend/support/views.py", line 206, in post
+    result = generate_answer(
+             ^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1139, in __call__
+    return self._mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1143, in _mock_call
+    return self._execute_mock_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/lib/python3.12/unittest/mock.py", line 1198, in _execute_mock_call
+    raise effect
+requests.exceptions.ConnectionError: Simulated Ollama outage
+ok
+test_15_manager_request (support.tests.SupportAssistantTests.test_15_manager_request) ... ok
+test_16_delivery_information (support.tests.SupportAssistantTests.test_16_delivery_information) ... ok
+test_17_russian_response (support.tests.SupportAssistantTests.test_17_russian_response) ... ok
+test_18_invalid_ai_response (support.tests.SupportAssistantTests.test_18_invalid_ai_response) ... AI provider unavailable
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>/src/backend/support/views.py", line 214, in post
+    pk for pk in result["product_ids"]
+                 ~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'product_ids'
+ok
+test_19_history_limit (support.tests.SupportAssistantTests.test_19_history_limit) ... ok
+test_20_request_throttling (support.tests.SupportAssistantTests.test_20_request_throttling) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.143s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+ OK
+System check identified no issues (0 silenced).
