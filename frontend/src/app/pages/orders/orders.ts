@@ -1,4 +1,5 @@
 import { Component, OnDestroy, OnInit, inject, signal } from '@angular/core';
+import { Subscription } from 'rxjs';
 import { FormsModule } from '@angular/forms';
 import { DatePipe } from '@angular/common';
 import { Router, RouterLink } from '@angular/router';
@@ -99,6 +100,7 @@ export class OrdersPage implements OnInit, OnDestroy {
   status = '';
   readonly statuses = ['', 'new', 'paid', 'shipped', 'delivered', 'cancelled'];
   private page = 1;
+  private request?: Subscription;
   private timer: ReturnType<typeof setTimeout> | undefined;
 
   ngOnInit() {
@@ -107,6 +109,7 @@ export class OrdersPage implements OnInit, OnDestroy {
 
   ngOnDestroy() {
     clearTimeout(this.timer);
+    this.request?.unsubscribe();
   }
 
   open(id: number) {
@@ -120,6 +123,7 @@ export class OrdersPage implements OnInit, OnDestroy {
   }
 
   reload() {
+    clearTimeout(this.timer);
     this.page = 1;
     this.fetch(false);
   }
@@ -131,7 +135,8 @@ export class OrdersPage implements OnInit, OnDestroy {
 
   private fetch(append: boolean) {
     this.loading.set(true);
-    this.cart.orders({ q: this.q.trim(), status: this.status, page: this.page }).subscribe({
+    this.request?.unsubscribe();
+    this.request = this.cart.orders({ q: this.q.trim(), status: this.status, page: this.page }).subscribe({
       next: (res) => {
         this.orders.set(append ? [...this.orders(), ...res.results] : res.results);
         this.total.set(res.count);
