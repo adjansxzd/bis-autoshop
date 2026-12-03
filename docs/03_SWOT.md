@@ -5,7 +5,7 @@
 | • "Fits my car" catalog: every part is linked to compatible car models; the product page says "fits / does not fit" | • Small demo catalog: 69 parts, 22 car models — a real shop needs thousands |
 | • Real stock: the cart and checkout never sell more than the warehouse has; every stock change is in a journal | • No VIN search yet (only make → model → year) |
 | • Full order process online: delivery choice, Kaspi QR / card (demo), status timeline, cancel → stock back | • Payments are demo only (no real Kaspi Pay / bank integration) |
-| • One admin panel with roles (manager / admin) for catalog, orders, warehouse, suppliers, analytics | • Runs locally (SQLite); not deployed to a public server yet |
+| • One admin panel with roles (manager / admin) for catalog, orders, warehouse, suppliers, analytics | • Free hosting (PythonAnywhere, SQLite): fine for a demo, not for real traffic |
 | • EN/RU interface and server messages; Google sign-in; guest cart; 3D view of parts | • No Kazakh language yet; photos are illustrative (Wikimedia), not the shop's own |
 | • 116 backend + 20 frontend automated tests | |
 
@@ -24,5 +24,5 @@ Actions, in order:
 
 1. **Before the final (Week 15):** keep the demo stable, fix feedback from the end-term check, add the missing improvements from the plan in the group report (security weak point, documentation).
 2. **Next version (if the project continued):** VIN search (decode the VIN to make/model/year with a public VIN decoder, then reuse our compatibility filter) — answers the main threat.
-3. **Then:** real Kaspi Pay integration and deployment (PostgreSQL, HTTPS) — turns weaknesses "demo payments" and "local only" into strengths.
+3. **Then:** real Kaspi Pay integration and a paid server with PostgreSQL — turns the weaknesses "demo payments" and "free hosting" into strengths. (The demo is already deployed: https://adjansxzd.pythonanywhere.com.)
 4. **Always:** a manager checks compatibility data when adding parts (only managers can edit the catalog), to protect the "fits my car" promise.

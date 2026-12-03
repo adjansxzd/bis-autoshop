@@ -3,6 +3,7 @@
 | | |
 |---|---|
 | **Lecture** | Friday 13:00–16:00 |
+| **Live demo** | https://adjansxzd.pythonanywhere.com (PythonAnywhere) |
 | **Group number and name** | 12 · Online Shop |
 | **Team number** | 12 |
 | **Project name** | BIS AutoShop (topic #11 "Online Shop": product catalogue, cart and order processing) |
@@ -15,8 +16,8 @@
 | 24B031632 | [adjansxzd](https://github.com/adjansxzd) | Application & development: Django REST API (accounts, JWT, Google sign-in, catalog, search, cart, checkout, order process, Kaspi QR demo payment), roles in the admin panel, connecting the Angular frontend to the API, security settings; AI-assisted, see [AI_USAGE.md](AI_USAGE.md) |
 | 24B032154 | [dkonakbayev](https://github.com/dkonakbayev) | Data & database: `inventory` app — warehouses, stock balances, stock receipts, stock journal, suppliers table, checkout integration and warehouse tests (PRs #1–#3) |
 | 24B031667 | [Aidanagit666](https://github.com/Aidanagit666) | Systems analysis & testing: phone/address validation at checkout, 20 frontend unit tests, 8 regression tests, test reports and evidence in [`testing/`](testing/) |
-| 24B031630 | _to be added_ | _to be filled in by the student_ |
-| 24B031995 | _to be added_ | _to be filled in by the student_ |
+| 24B031630 | [Altynbekoova](https://github.com/Altynbekoova) | Testing & analytics: server-side check of the price range in the catalog filter, cancelling outdated requests in the order search, 5 regression tests for filters and purchase history ([PR #5](https://github.com/adjansxzd/bis-autoshop/pull/5)) |
+| 24B031995 | [Salauatov](https://github.com/Salauatov) | Architecture & security: _to be filled in by the student_ |
 
 ## What the system does
 
