@@ -8,7 +8,7 @@ a(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 
 a('<defs><marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="14" markerHeight="14" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#fff" stroke="#333" stroke-width="1.2"/></marker>'
   '<marker id="open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10" fill="none" stroke="#666" stroke-width="1.3"/></marker></defs>')
 a(f'<rect width="{W}" height="{H}" fill="#fff"/>')
-a(f'<text x="{W/2}" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#111">BIS AutoShop — Use-case diagram</text>')
+a(f'<text x="{W/2}" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#111">BIS AutoShop: use-case diagram</text>')
 # system boundary
 SX, SY, SW, SH = 300, 70, 900, 965
 a(f'<rect x="{SX}" y="{SY}" width="{SW}" height="{SH}" rx="14" fill="#f7f9fc" stroke="#2b4c7e" stroke-width="2"/>')
@@ -104,7 +104,7 @@ a(f'<line x1="{gx-grx}" y1="{gy}" x2="{rx_+rrx}" y2="{ry_+8}" stroke="#666" stro
 a(f'<text x="{(gx-grx+rx_+rrx)/2+52:.0f}" y="{(gy+ry_)/2+90:.0f}" font-size="12" fill="#555">«extend»</text>')
 
 # legend
-a(f'<text x="{W/2}" y="{H-8}" text-anchor="middle" font-size="12" fill="#555">Hollow arrow = generalization (a Customer can do everything a Guest can; an Administrator everything a Manager can). 5 actors · 19 use cases.</text>')
+a(f'<text x="{W/2}" y="{H-8}" text-anchor="middle" font-size="12" fill="#555">Hollow arrow = generalization (a Customer can do everything a Guest can; an Administrator everything a Manager can). 5 actors, 19 use cases.</text>')
 a('</svg>')
 svg = sys.argv[1]
 open(svg, "w").write("\n".join(out))

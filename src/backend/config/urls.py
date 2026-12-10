@@ -35,6 +35,7 @@ def spa(request, *args, **kwargs):
 SPA_BUILT = (settings.FRONTEND_DIST / "index.html").exists()
 
 urlpatterns = [
+    path("api/support/", include("support.urls")),
     # with a built frontend "/" is the shop; in development it points to the API docs
     path("", spa if SPA_BUILT else RedirectView.as_view(url="/api/docs/", permanent=False)),
     path("admin/analytics/", admin.site.admin_view(analytics_page), name="admin-analytics"),  # staff only
@@ -56,4 +57,4 @@ elif settings.SERVE_MEDIA:
 
 # any other page address of the shop (/cart, /product/3 …) -> index.html; API/admin/media/static are not caught
 if SPA_BUILT:
-    urlpatterns += [re_path(r"^(?!api/|admin/|media/|static/).*$", spa)]
+    urlpatterns += [re_path(r"^(?!api/|admin/|media/|static/)(?!.*\.[A-Za-z0-9]{1,8}/?$).*$", spa)]

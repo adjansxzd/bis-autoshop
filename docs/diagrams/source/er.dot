@@ -1,5 +1,5 @@
 digraph ER {
-graph [rankdir=LR, fontname="Inter", fontsize=22, nodesep=0.3, ranksep=1.1, pad=0.3, label="BIS AutoShop — ER diagram (main tables; PK = primary key, FK = foreign key, UK = unique)", labelloc=t];
+graph [rankdir=LR, fontname="Inter", fontsize=22, nodesep=0.3, ranksep=1.1, pad=0.3, label="BIS AutoShop: ER diagram (main tables; PK = primary key, FK = foreign key, UK = unique)", labelloc=t];
 node [shape=plain, fontname="Inter", fontsize=12];
 edge [fontname="Inter", fontsize=10, color="#555555", dir=both, arrowsize=0.9];
 "User" [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4" bgcolor="#e8f0fb"><tr><td colspan="3" bgcolor="#2b4c7e"><font color="white"><b>User</b></font></td></tr><tr><td align="left"><font color="#b45309"><b>PK</b></font></td><td align="left" port="id">id</td><td align="left"><font color="#555555">int</font></td></tr><tr><td align="left"></td><td align="left" port="username">username (UK)</td><td align="left"><font color="#555555">varchar</font></td></tr><tr><td align="left"></td><td align="left" port="email">email (UK)</td><td align="left"><font color="#555555">varchar</font></td></tr><tr><td align="left"></td><td align="left" port="phone">phone</td><td align="left"><font color="#555555">varchar</font></td></tr><tr><td align="left"></td><td align="left" port="role">role</td><td align="left"><font color="#555555">varchar</font></td></tr></table>>];
@@ -50,4 +50,4 @@ edge [fontname="Inter", fontsize=10, color="#555555", dir=both, arrowsize=0.9];
 "StockMovement" -> "Order" [arrowtail=crowodot, arrowhead=teeodot];
 "StockMovement" -> "StockReceipt" [arrowtail=crowodot, arrowhead=teeodot];
 "StockMovement" -> "User" [arrowtail=crowodot, arrowhead=teeodot];
-}
+}

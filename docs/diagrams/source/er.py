@@ -73,7 +73,7 @@ def label(name, color, rows, table):
         port = col.split(" ")[0]
         h += f'<tr><td align="left">{kk}</td><td align="left" port="{port}">{col.replace("&","&amp;")}</td><td align="left"><font color="#555555">{t.replace("→","&rarr;")}</font></td></tr>'
     return "<" + h + "</table>>"
-out = ['digraph ER {', 'graph [rankdir=LR, fontname="Inter", fontsize=22, nodesep=0.3, ranksep=1.1, pad=0.3, label="BIS AutoShop — ER diagram (main tables; PK = primary key, FK = foreign key, UK = unique)", labelloc=t];',
+out = ['digraph ER {', 'graph [rankdir=LR, fontname="Inter", fontsize=22, nodesep=0.3, ranksep=1.1, pad=0.3, label="BIS AutoShop: ER diagram (main tables; PK = primary key, FK = foreign key, UK = unique)", labelloc=t];',
        'node [shape=plain, fontname="Inter", fontsize=12];', 'edge [fontname="Inter", fontsize=10, color="#555555", dir=both, arrowsize=0.9];']
 for name, color, rows, table in nodes:
     out.append(f'"{name}" [label={label(name, color, rows, table)}];')

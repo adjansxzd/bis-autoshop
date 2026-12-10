@@ -2,7 +2,7 @@
 
 ## Part photos
 
-Every part has an **illustrative** photo of the same kind of part in `src/frontend/public/parts/sku/<SKU>.jpg`, taken from [Wikimedia Commons](https://commons.wikimedia.org) under free licenses (the product page labels it "Illustrative photo"; brands on a photo may differ from the product). Parts with no honest match (AC-006, CO-003, IG-004, LT-004, SU-003) show their category icon instead. Photos were resized/cropped to 800×600.
+Every part has an **illustrative** photo of the same kind of part in `src/frontend/public/parts/sku/<SKU>.jpg`, taken from [Wikimedia Commons](https://commons.wikimedia.org) under free licenses (the product page labels it "Illustrative photo"; brands on a photo may differ from the product). Photos were resized/cropped to 800×600.
 
 To give a part its **own** photo: upload it in the admin panel (Products → photo) or put `<SKU>.jpg` into `src/backend/catalog/seed_images/` and run `python manage.py seed` — an uploaded photo always wins.
 
@@ -13,6 +13,7 @@ To give a part its **own** photo: upload it in the admin panel (Products → pho
 | `parts/sku/AC-003.jpg` | [Tailored-rubber-mats-moulded-car-mats.jpg](https://commons.wikimedia.org/wiki/File:Tailored-rubber-mats-moulded-car-mats.jpg) | Keystones | CC BY-SA 3.0 |
 | `parts/sku/AC-004.jpg` | [Car universal holder for smartphones and phablets, Oude Pekela (2018) 04.jpg](https://commons.wikimedia.org/wiki/File:Car_universal_holder_for_smartphones_and_phablets,_Oude_Pekela_(2018)_04.jpg) | Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons.(Wa | CC BY-SA 4.0 |
 | `parts/sku/AC-005.jpg` | [Triangle de présignalisation.JPG](https://commons.wikimedia.org/wiki/File:Triangle_de_pr%C3%A9signalisation.JPG) | Roulex 45 | CC BY-SA 3.0 |
+| `parts/sku/AC-006.jpg` | [Trunk of Jetour T1 with floor board pulled open during GIIAS 2026 in Bandung 20260911 184227.jpg](https://commons.wikimedia.org/wiki/File:Trunk_of_Jetour_T1_with_floor_board_pulled_open_during_GIIAS_2026_in_Bandung_20260911_184227.jpg) | M Raisfath | CC BY 4.0 |
 | `parts/sku/AC-007.jpg` | [Compressor Tire Pump Tyre Pump Edited 2020 (49906791062).jpg](https://commons.wikimedia.org/wiki/File:Compressor_Tire_Pump_Tyre_Pump_Edited_2020_(49906791062).jpg) | Tool Dude8mm | CC BY 2.0 |
 | `parts/sku/AC-008.jpg` | [Booster cables.jpg](https://commons.wikimedia.org/wiki/File:Booster_cables.jpg) | Qurren | CC BY-SA 3.0 |
 | `parts/sku/AC-009.jpg` | [Fancy Ice Scraper.png](https://commons.wikimedia.org/wiki/File:Fancy_Ice_Scraper.png) | Brandenads | CC0 |
@@ -34,6 +35,7 @@ To give a part its **own** photo: upload it in the admin panel (Products → pho
 | `parts/sku/CA-003.jpg` | [Auto detailing portland.jpg](https://commons.wikimedia.org/wiki/File:Auto_detailing_portland.jpg) | Squeegeedetailofficial | CC BY-SA 4.0 |
 | `parts/sku/CO-001.jpg` | [Automobile radiator.jpg](https://commons.wikimedia.org/wiki/File:Automobile_radiator.jpg) | — | Public domain |
 | `parts/sku/CO-002.jpg` | [Replacement Thermostat.jpg](https://commons.wikimedia.org/wiki/File:Replacement_Thermostat.jpg) | Hoikka1 | CC BY-SA 3.0 |
+| `parts/sku/CO-003.jpg` | [Automotive coolant pump 6C1Q-8K500-AF-3352.jpg](https://commons.wikimedia.org/wiki/File:Automotive_coolant_pump_6C1Q-8K500-AF-3352.jpg) | Raimond Spekking | CC BY-SA 4.0 |
 | `parts/sku/CO-004.jpg` | [Timing belt.jpg](https://commons.wikimedia.org/wiki/File:Timing_belt.jpg) | Cain | CC BY-SA 1.0 |
 | `parts/sku/EL-001.jpg` | [Batterie TUNDRA EFB.jpg](https://commons.wikimedia.org/wiki/File:Batterie_TUNDRA_EFB.jpg) | Rombat france | CC BY-SA 4.0 |
 | `parts/sku/EL-002.jpg` | [Super Start Platinum Car Battery.jpg](https://commons.wikimedia.org/wiki/File:Super_Start_Platinum_Car_Battery.jpg) | TaurusEmerald | CC BY-SA 4.0 |
@@ -50,9 +52,11 @@ To give a part its **own** photo: upload it in the admin panel (Products → pho
 | `parts/sku/IG-001.jpg` | [SparkPlug ILZKBR7A.jpg](https://commons.wikimedia.org/wiki/File:SparkPlug_ILZKBR7A.jpg) | NGK SPARKPLUG | CC BY-SA 4.0 |
 | `parts/sku/IG-002.jpg` | [Spark plug.jpg](https://commons.wikimedia.org/wiki/File:Spark_plug.jpg) | — | Public domain |
 | `parts/sku/IG-003.jpg` | [Ignition coil module.jpg](https://commons.wikimedia.org/wiki/File:Ignition_coil_module.jpg) | Cschirp | CC BY-SA 3.0 de |
+| `parts/sku/IG-004.jpg` | [Duraspark II distributor, cap and HT (high tension) wires.jpg](https://commons.wikimedia.org/wiki/File:Duraspark_II_distributor,_cap_and_HT_(high_tension)_wires.jpg) | Bill Wrigley | CC BY-SA 4.0 |
 | `parts/sku/LT-001.jpg` | [Philips H7 12V 55W.jpg](https://commons.wikimedia.org/wiki/File:Philips_H7_12V_55W.jpg) | btr | CC BY-SA 2.5 |
 | `parts/sku/LT-002.jpg` | [Led car bulbs.jpg](https://commons.wikimedia.org/wiki/File:Led_car_bulbs.jpg) | Sebacalka | CC BY-SA 4.0 |
 | `parts/sku/LT-003.jpg` | [045 Replacing car headlight bulb - HIR2 type 12V halogen lightbulb for Toyota Auris.jpg](https://commons.wikimedia.org/wiki/File:045_Replacing_car_headlight_bulb_-_HIR2_type_12V_halogen_lightbulb_for_Toyota_Auris.jpg) | Marek Ślusarczyk (Tupungato) Photo portfolio | CC BY 3.0 |
+| `parts/sku/LT-004.jpg` | [Front Headlight & Fog Light - 2012 Nissan Xterra Pro-4X (7549937274).jpg](https://commons.wikimedia.org/wiki/File:Front_Headlight_%26_Fog_Light_-_2012_Nissan_Xterra_Pro-4X_(7549937274).jpg) | Michael Sheehan | CC BY 2.0 |
 | `parts/sku/LT-005.jpg` | [Compare of old and new w5w light bulb.jpg](https://commons.wikimedia.org/wiki/File:Compare_of_old_and_new_w5w_light_bulb.jpg) | Sebacalka | CC BY-SA 4.0 |
 | `parts/sku/OIL-001.jpg` | [Castrol Import Multi-Vehicle Rear.jpg](https://commons.wikimedia.org/wiki/File:Castrol_Import_Multi-Vehicle_Rear.jpg) | Hymn62 | CC BY-SA 4.0 |
 | `parts/sku/OIL-002.jpg` | [Castrol gtx motoroil.jpg](https://commons.wikimedia.org/wiki/File:Castrol_gtx_motoroil.jpg) | Frankieleon | CC BY 2.0 |
@@ -64,6 +68,7 @@ To give a part its **own** photo: upload it in the admin panel (Products → pho
 | `parts/sku/OIL-008.jpg` | [Windshield washer fluid can.jpg](https://commons.wikimedia.org/wiki/File:Windshield_washer_fluid_can.jpg) | Santeri Viinamäki | CC BY-SA 4.0 |
 | `parts/sku/SU-001.jpg` | [Shock absorber.png](https://commons.wikimedia.org/wiki/File:Shock_absorber.png) | Dape13 | CC BY-SA 4.0 |
 | `parts/sku/SU-002.jpg` | [Damper 1.jpg](https://commons.wikimedia.org/wiki/File:Damper_1.jpg) | No machine-readable author provided. TEy~commonswiki assumed | CC BY-SA 3.0 |
+| `parts/sku/SU-003.jpg` | [Stabilisatorkoppelstange mit Kugelgelenken BWCM IMG 20160202 1602.jpg](https://commons.wikimedia.org/wiki/File:Stabilisatorkoppelstange_mit_Kugelgelenken_BWCM_IMG_20160202_1602.jpg) | Hans Haase | CC BY-SA 4.0 |
 | `parts/sku/SU-004.jpg` | [Coilovers.jpg](https://commons.wikimedia.org/wiki/File:Coilovers.jpg) | Cameron Chapman | CC BY 2.0 |
 | `parts/sku/SU-005.jpg` | [Track control arm for a Kia Ceed 02.jpg](https://commons.wikimedia.org/wiki/File:Track_control_arm_for_a_Kia_Ceed_02.jpg) | So9q | CC BY-SA 4.0 |
 | `parts/sku/SU-006.jpg` | [Front suspension of Toyota Land Cruiser J60.jpg](https://commons.wikimedia.org/wiki/File:Front_suspension_of_Toyota_Land_Cruiser_J60.jpg) | Pittigrilli | CC BY-SA 4.0 |
